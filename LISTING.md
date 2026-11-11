@@ -1,8 +1,8 @@
 # Android image index
 
-Generated 2026-11-05 14:17 UTC from [flash.android.com](https://flash.android.com/).
+Generated 2026-11-11 13:47 UTC from [flash.android.com](https://flash.android.com/).
 
-**4195** builds across **83** products, **46** devices with images.
+**4222** builds across **83** products, **46** devices with images.
 
 ## Active builds
 
@@ -165,15 +165,15 @@ Generated 2026-11-05 14:17 UTC from [flash.android.com](https://flash.android.co
 
 | Device | Codename | Builds | Newest |
 |---|---|---|---|
-| [Pixel 10 (frankel)](devices/frankel.md) | `frankel` | 86 | `ZP11.261016.008` (16754936) |
-| [Pixel 10 Pro (blazer)](devices/blazer.md) | `blazer` | 86 | `ZP11.261016.008` (16754936) |
-| [Pixel 10 Pro Fold (rango)](devices/rango.md) | `rango` | 79 | `ZP11.261016.008` (16754936) |
-| [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `mustang` | 86 | `ZP11.261016.008` (16754936) |
-| [Pixel 10a (stallion)](devices/stallion.md) | `stallion` | 46 | `ZP11.261016.008` (16754936) |
-| [Pixel 11](devices/cubs.md) | `cubs` | 16 | `ZP11.261016.008` (16754936) |
-| [Pixel 11 Pro](devices/grizzly.md) | `grizzly` | 16 | `ZP11.261016.008` (16754936) |
-| [Pixel 11 Pro Fold](devices/yogi.md) | `yogi` | 16 | `ZP11.261016.008` (16754936) |
-| [Pixel 11 Pro XL](devices/kodiak.md) | `kodiak` | 16 | `ZP11.261016.008` (16754936) |
+| [Pixel 10 (frankel)](devices/frankel.md) | `frankel` | 87 | `ZP11.261016.008` (16754936) |
+| [Pixel 10 Pro (blazer)](devices/blazer.md) | `blazer` | 87 | `ZP11.261016.008` (16754936) |
+| [Pixel 10 Pro Fold (rango)](devices/rango.md) | `rango` | 80 | `ZP11.261016.008` (16754936) |
+| [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `mustang` | 87 | `ZP11.261016.008` (16754936) |
+| [Pixel 10a (stallion)](devices/stallion.md) | `stallion` | 47 | `ZP11.261016.008` (16754936) |
+| [Pixel 11](devices/cubs.md) | `cubs` | 18 | `ZP11.261016.008` (16754936) |
+| [Pixel 11 Pro](devices/grizzly.md) | `grizzly` | 18 | `ZP11.261016.008` (16754936) |
+| [Pixel 11 Pro Fold](devices/yogi.md) | `yogi` | 18 | `ZP11.261016.008` (16754936) |
+| [Pixel 11 Pro XL](devices/kodiak.md) | `kodiak` | 18 | `ZP11.261016.008` (16754936) |
 | [Pixel 2 (walleye)](devices/walleye.md) | `walleye` | 56 | `RP1A.201005.004.A1` (6934943) |
 | [Pixel 2 XL (taimen)](devices/taimen.md) | `taimen` | 52 | `RP1A.201005.004.A1` (6934943) |
 | [Pixel 3 (blueline)](devices/blueline.md) | `blueline` | 112 | `SP1A.210812.016.C2` (8618562) |
@@ -188,20 +188,20 @@ Generated 2026-11-05 14:17 UTC from [flash.android.com](https://flash.android.co
 | [Pixel 5a with 5G (barbet)](devices/barbet.md) | `barbet` | 115 | `AP2A.240805.005.S4` (12281092) |
 | [Pixel 6 (oriole)](devices/oriole.md) | `oriole` | 261 | `CP3A.261005.002.A1` (16269273) |
 | [Pixel 6 Pro (raven)](devices/raven.md) | `raven` | 260 | `CP3A.261005.002.A1` (16269273) |
-| [Pixel 6a (bluejay)](devices/bluejay.md) | `bluejay` | 71 | `ZP11.261016.008` (16754936) |
-| [Pixel 7 (panther)](devices/panther.md) | `panther` | 208 | `ZP11.261016.008` (16754936) |
-| [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `cheetah` | 208 | `ZP11.261016.008` (16754936) |
-| [Pixel 7a (lynx)](devices/lynx.md) | `lynx` | 176 | `ZP11.261016.008` (16754936) |
-| [Pixel 8 (shiba)](devices/shiba.md) | `shiba` | 165 | `ZP11.261016.008` (16754936) |
-| [Pixel 8 Pro (husky)](devices/husky.md) | `husky` | 166 | `ZP11.261016.008` (16754936) |
-| [Pixel 8a (akita)](devices/akita.md) | `akita` | 136 | `ZP11.261016.008` (16754936) |
-| [Pixel 9 (tokay)](devices/tokay.md) | `tokay` | 133 | `ZP11.261016.008` (16754936) |
-| [Pixel 9 Pro (caiman)](devices/caiman.md) | `caiman` | 130 | `ZP11.261016.008` (16754936) |
-| [Pixel 9 Pro Fold (comet)](devices/comet.md) | `comet` | 129 | `ZP11.261016.008` (16754936) |
-| [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `komodo` | 131 | `ZP11.261016.008` (16754936) |
-| [Pixel 9a (tegu)](devices/tegu.md) | `tegu` | 95 | `ZP11.261016.008` (16754936) |
-| [Pixel Fold (felix)](devices/felix.md) | `felix` | 175 | `ZP11.261016.008` (16754936) |
-| [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `tangorpro` | 150 | `ZP11.261016.008` (16754936) |
+| [Pixel 6a (bluejay)](devices/bluejay.md) | `bluejay` | 72 | `ZP11.261016.008` (16754936) |
+| [Pixel 7 (panther)](devices/panther.md) | `panther` | 209 | `ZP11.261016.008` (16754936) |
+| [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `cheetah` | 209 | `ZP11.261016.008` (16754936) |
+| [Pixel 7a (lynx)](devices/lynx.md) | `lynx` | 177 | `ZP11.261016.008` (16754936) |
+| [Pixel 8 (shiba)](devices/shiba.md) | `shiba` | 166 | `ZP11.261016.008` (16754936) |
+| [Pixel 8 Pro (husky)](devices/husky.md) | `husky` | 167 | `ZP11.261016.008` (16754936) |
+| [Pixel 8a (akita)](devices/akita.md) | `akita` | 137 | `ZP11.261016.008` (16754936) |
+| [Pixel 9 (tokay)](devices/tokay.md) | `tokay` | 134 | `ZP11.261016.008` (16754936) |
+| [Pixel 9 Pro (caiman)](devices/caiman.md) | `caiman` | 131 | `ZP11.261016.008` (16754936) |
+| [Pixel 9 Pro Fold (comet)](devices/comet.md) | `comet` | 130 | `ZP11.261016.008` (16754936) |
+| [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `komodo` | 132 | `ZP11.261016.008` (16754936) |
+| [Pixel 9a (tegu)](devices/tegu.md) | `tegu` | 96 | `ZP11.261016.008` (16754936) |
+| [Pixel Fold (felix)](devices/felix.md) | `felix` | 176 | `ZP11.261016.008` (16754936) |
+| [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `tangorpro` | 151 | `ZP11.261016.008` (16754936) |
 | [Pixel Watch - Bluetooth/Wi-Fi (r11btwifi)](devices/r11btwifi.md) | `r11btwifi` | 34 | `BW1A.251005.003.W1` (14124465) |
 | [Pixel Watch - LTE (r11)](devices/r11.md) | `r11` | 38 | `BW1A.251005.003.W1` (14124465) |
 | [Pixel Watch 2 - Bluetooth/Wi-Fi (aurora)](devices/aurora.md) | `aurora` | 21 | `CP3A.260905.002.E1` (16053217) |

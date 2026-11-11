@@ -2,11 +2,13 @@
 
 Codenames: `grizzly`
 
-16 build(s). Newest first.
+18 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `grizzly_beta` | 7.72 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/grizzly_beta-zp11.261016.008-factory-9c4cf500.zip) |
+| 16745534 | `CP4A.261105.040.B2` |  |  |  | `grizzly` |  | [zip](https://dl.google.com/dl/android/aosp/grizzly-cp4a.261105.040.b2-factory-dc23ec13.zip) |
+| 16731845 | `CP4A.261105.040.D1` |  |  |  | `grizzly` |  | [zip](https://dl.google.com/dl/android/aosp/grizzly-cp4a.261105.040.d1-factory-88a94537.zip) |
 | 16730940 | `DP11.261016.004` | Android 17 QPR3 Beta 3 |  | **yes** | `grizzly_beta` | 14.40 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261016.004-factory-860529ea.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `grizzly_beta` | 14.40 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-cp41.260831.019-factory-1fc920fc.zip) |
 | 16594701 | `DP11.261002.005` | Android 17 QPR3 Beta 2 |  |  | `grizzly_beta` | 14.46 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261002.005-factory-2c96dd03.zip) |

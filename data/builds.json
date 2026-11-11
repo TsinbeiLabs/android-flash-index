@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-05 14:17 UTC",
+  "generated": "2026-11-11 13:47 UTC",
   "source": "https://flash.android.com/",
   "api": "https://flashstation-pa.clients6.google.com/v1/builds",
   "counts": {
-    "builds": 4195,
+    "builds": 4222,
     "products": 83,
     "active": 131
   },
@@ -333,6 +333,13 @@
     "Privacy Sandbox on Android 14 Developer Preview 9"
   ],
   "builds": [
+    {
+      "product": "akita",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "akita-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/akita-cp4a.261105.040.a1-factory-4a6a21e9.zip"
+    },
     {
       "product": "akita",
       "buildId": "16271449",
@@ -4518,6 +4525,13 @@
     },
     {
       "product": "blazer",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "blazer-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/blazer-cp4a.261105.040.a1-factory-29470c27.zip"
+    },
+    {
+      "product": "blazer",
       "buildId": "16271449",
       "releaseName": "CP3A.261005.005",
       "target": "blazer-user",
@@ -5460,6 +5474,13 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 9957935477
+    },
+    {
+      "product": "bluejay",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "bluejay-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/bluejay-cp4a.261105.040.a1-factory-6d715aaf.zip"
     },
     {
       "product": "bluejay",
@@ -8419,6 +8440,13 @@
     },
     {
       "product": "caiman",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "caiman-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/caiman-cp4a.261105.040.a1-factory-fb19806d.zip"
+    },
+    {
+      "product": "caiman",
       "buildId": "16271449",
       "releaseName": "CP3A.261005.005",
       "target": "caiman-user",
@@ -9858,6 +9886,13 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 3550137286
+    },
+    {
+      "product": "cheetah",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "cheetah-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/cheetah-cp4a.261105.040.a1-factory-b255f8dd.zip"
     },
     {
       "product": "cheetah",
@@ -12252,6 +12287,13 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 2815286778
+    },
+    {
+      "product": "comet",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "comet-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/comet-cp4a.261105.040.a1-factory-f31faaf6.zip"
     },
     {
       "product": "comet",
@@ -14712,6 +14754,20 @@
     },
     {
       "product": "cubs",
+      "buildId": "16745534",
+      "releaseName": "CP4A.261105.040.B2",
+      "target": "cubs-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/cubs-cp4a.261105.040.b2-factory-cc7a5fe3.zip"
+    },
+    {
+      "product": "cubs",
+      "buildId": "16731845",
+      "releaseName": "CP4A.261105.040.D1",
+      "target": "cubs-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/cubs-cp4a.261105.040.d1-factory-0f422308.zip"
+    },
+    {
+      "product": "cubs",
       "buildId": "16433324",
       "releaseName": "CD1A.261005.003.B1",
       "target": "cubs-user",
@@ -15066,6 +15122,13 @@
       "releaseName": "TWD6.230602.040",
       "target": "eos-user",
       "factoryImageUrl": "https://dl.google.com/dl/android/aosp/eos-twd6.230602.040-factory-804296eb.zip"
+    },
+    {
+      "product": "felix",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "felix-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/felix-cp4a.261105.040.a1-factory-39b9bdc3.zip"
     },
     {
       "product": "felix",
@@ -17701,6 +17764,13 @@
     },
     {
       "product": "frankel",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "frankel-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/frankel-cp4a.261105.040.a1-factory-d7821c4c.zip"
+    },
+    {
+      "product": "frankel",
       "buildId": "16271449",
       "releaseName": "CP3A.261005.005",
       "target": "frankel-user",
@@ -18657,6 +18727,20 @@
       "releaseName": "CD5A.260611.008",
       "target": "goteria-user",
       "factoryImageUrl": "https://dl.google.com/dl/android/aosp/goteria-cd5a.260611.008-factory-5df69418.zip"
+    },
+    {
+      "product": "grizzly",
+      "buildId": "16745534",
+      "releaseName": "CP4A.261105.040.B2",
+      "target": "grizzly-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/grizzly-cp4a.261105.040.b2-factory-dc23ec13.zip"
+    },
+    {
+      "product": "grizzly",
+      "buildId": "16731845",
+      "releaseName": "CP4A.261105.040.D1",
+      "target": "grizzly-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/grizzly-cp4a.261105.040.d1-factory-88a94537.zip"
     },
     {
       "product": "grizzly",
@@ -19853,6 +19937,13 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 1507586105
+    },
+    {
+      "product": "husky",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "husky-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/husky-cp4a.261105.040.a1-factory-03e02c8b.zip"
     },
     {
       "product": "husky",
@@ -21737,6 +21828,20 @@
     },
     {
       "product": "kodiak",
+      "buildId": "16745534",
+      "releaseName": "CP4A.261105.040.B2",
+      "target": "kodiak-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/kodiak-cp4a.261105.040.b2-factory-491ea908.zip"
+    },
+    {
+      "product": "kodiak",
+      "buildId": "16731845",
+      "releaseName": "CP4A.261105.040.D1",
+      "target": "kodiak-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/kodiak-cp4a.261105.040.d1-factory-b5914cd6.zip"
+    },
+    {
+      "product": "kodiak",
       "buildId": "16433324",
       "releaseName": "CD1A.261005.003.B1",
       "target": "kodiak-user",
@@ -21916,6 +22021,13 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 15512838832
+    },
+    {
+      "product": "komodo",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "komodo-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/komodo-cp4a.261105.040.a1-factory-ef15b7ca.zip"
     },
     {
       "product": "komodo",
@@ -23374,6 +23486,13 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 3516670902
+    },
+    {
+      "product": "lynx",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "lynx-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/lynx-cp4a.261105.040.a1-factory-82255bd4.zip"
     },
     {
       "product": "lynx",
@@ -25474,6 +25593,13 @@
       "releaseName": "BD5A.250325.139.A1",
       "target": "menari_lte-user",
       "factoryImageUrl": "https://dl.google.com/dl/android/aosp/menari_lte-bd5a.250325.139.a1-factory-1a3022d5.zip"
+    },
+    {
+      "product": "mustang",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "mustang-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/mustang-cp4a.261105.040.a1-factory-92ffc289.zip"
     },
     {
       "product": "mustang",
@@ -29442,6 +29568,13 @@
     },
     {
       "product": "panther",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "panther-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/panther-cp4a.261105.040.a1-factory-fc8d5970.zip"
+    },
+    {
+      "product": "panther",
       "buildId": "16269273",
       "releaseName": "CP3A.261005.002.A1",
       "target": "panther-user",
@@ -32337,6 +32470,13 @@
       "releaseName": "RWD9.220429.033.G1",
       "target": "r11btwifi-user",
       "factoryImageUrl": "https://dl.google.com/dl/android/aosp/r11btwifi-rwd9.220429.033.g1-factory-e7c434da.zip"
+    },
+    {
+      "product": "rango",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "rango-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/rango-cp4a.261105.040.a1-factory-3fc4f4f2.zip"
     },
     {
       "product": "rango",
@@ -38034,6 +38174,13 @@
     },
     {
       "product": "shiba",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "shiba-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/shiba-cp4a.261105.040.a1-factory-b63bfa82.zip"
+    },
+    {
+      "product": "shiba",
       "buildId": "16271449",
       "releaseName": "CP3A.261005.005",
       "target": "shiba-user",
@@ -39980,6 +40127,13 @@
     },
     {
       "product": "stallion",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "stallion-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/stallion-cp4a.261105.040.a1-factory-45cdadb1.zip"
+    },
+    {
+      "product": "stallion",
       "buildId": "16271449",
       "releaseName": "CP3A.261005.005",
       "target": "stallion-user",
@@ -40901,6 +41055,13 @@
       "releaseName": "OPD1.170816.010",
       "target": "taimen-user",
       "factoryImageUrl": "https://dl.google.com/dl/android/aosp/taimen-opd1.170816.010-factory-c796ddb4.zip"
+    },
+    {
+      "product": "tangorpro",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "tangorpro-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/tangorpro-cp4a.261105.040.a1-factory-fdb9a7be.zip"
     },
     {
       "product": "tangorpro",
@@ -42719,6 +42880,13 @@
     },
     {
       "product": "tegu",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "tegu-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/tegu-cp4a.261105.040.a1-factory-c2c4d4f6.zip"
+    },
+    {
+      "product": "tegu",
       "buildId": "16271449",
       "releaseName": "CP3A.261005.005",
       "target": "tegu-user",
@@ -43808,6 +43976,13 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 3785296671
+    },
+    {
+      "product": "tokay",
+      "buildId": "16581829",
+      "releaseName": "CP4A.261105.040.A1",
+      "target": "tokay-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/tokay-cp4a.261105.040.a1-factory-56a748a0.zip"
     },
     {
       "product": "tokay",
@@ -45677,6 +45852,20 @@
       "releaseName": "OPD1.170816.010",
       "target": "walleye-user",
       "factoryImageUrl": "https://dl.google.com/dl/android/aosp/walleye-opd1.170816.010-factory-63083164.zip"
+    },
+    {
+      "product": "yogi",
+      "buildId": "16745534",
+      "releaseName": "CP4A.261105.040.B2",
+      "target": "yogi-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/yogi-cp4a.261105.040.b2-factory-94806de4.zip"
+    },
+    {
+      "product": "yogi",
+      "buildId": "16731845",
+      "releaseName": "CP4A.261105.040.D1",
+      "target": "yogi-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/yogi-cp4a.261105.040.d1-factory-80f03b7f.zip"
     },
     {
       "product": "yogi",

@@ -2,11 +2,13 @@
 
 Codenames: `cubs`
 
-16 build(s). Newest first.
+18 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `cubs_beta` | 7.76 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/cubs_beta-zp11.261016.008-factory-901257f0.zip) |
+| 16745534 | `CP4A.261105.040.B2` |  |  |  | `cubs` |  | [zip](https://dl.google.com/dl/android/aosp/cubs-cp4a.261105.040.b2-factory-cc7a5fe3.zip) |
+| 16731845 | `CP4A.261105.040.D1` |  |  |  | `cubs` |  | [zip](https://dl.google.com/dl/android/aosp/cubs-cp4a.261105.040.d1-factory-0f422308.zip) |
 | 16730940 | `DP11.261016.004` | Android 17 QPR3 Beta 3 |  | **yes** | `cubs_beta` | 14.43 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261016.004-factory-5dcc3423.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `cubs_beta` | 14.44 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-cp41.260831.019-factory-4f3a2e5b.zip) |
 | 16594701 | `DP11.261002.005` | Android 17 QPR3 Beta 2 |  |  | `cubs_beta` | 14.50 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261002.005-factory-36850da9.zip) |

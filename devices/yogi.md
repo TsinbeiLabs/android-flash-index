@@ -2,11 +2,13 @@
 
 Codenames: `yogi`
 
-16 build(s). Newest first.
+18 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `yogi_beta` | 7.62 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/yogi_beta-zp11.261016.008-factory-8b97b206.zip) |
+| 16745534 | `CP4A.261105.040.B2` |  |  |  | `yogi` |  | [zip](https://dl.google.com/dl/android/aosp/yogi-cp4a.261105.040.b2-factory-94806de4.zip) |
+| 16731845 | `CP4A.261105.040.D1` |  |  |  | `yogi` |  | [zip](https://dl.google.com/dl/android/aosp/yogi-cp4a.261105.040.d1-factory-80f03b7f.zip) |
 | 16730940 | `DP11.261016.004` | Android 17 QPR3 Beta 3 |  | **yes** | `yogi_beta` | 14.29 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261016.004-factory-b27f832a.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `yogi_beta` | 14.30 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-cp41.260831.019-factory-d1d1450f.zip) |
 | 16594701 | `DP11.261002.005` | Android 17 QPR3 Beta 2 |  |  | `yogi_beta` | 14.36 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261002.005-factory-12cc585b.zip) |
