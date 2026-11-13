@@ -2,14 +2,15 @@
 
 Codenames: `kodiak`
 
-18 build(s). Newest first.
+19 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  | **yes** | `kodiak_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261030.003-factory-2cc3cf49.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `kodiak_beta` | 7.73 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/kodiak_beta-zp11.261016.008-factory-21dd31fa.zip) |
 | 16745534 | `CP4A.261105.040.B2` |  |  |  | `kodiak` |  | [zip](https://dl.google.com/dl/android/aosp/kodiak-cp4a.261105.040.b2-factory-491ea908.zip) |
 | 16731845 | `CP4A.261105.040.D1` |  |  |  | `kodiak` |  | [zip](https://dl.google.com/dl/android/aosp/kodiak-cp4a.261105.040.d1-factory-b5914cd6.zip) |
-| 16730940 | `DP11.261016.004` | Android 17 QPR3 Beta 3 |  | **yes** | `kodiak_beta` | 14.40 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261016.004-factory-bb824a7c.zip) |
+| 16730940 | `DP11.261016.004` | Android 17 QPR3 Beta 3 |  |  | `kodiak_beta` | 14.40 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261016.004-factory-bb824a7c.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `kodiak_beta` | 14.41 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-cp41.260831.019-factory-c4786468.zip) |
 | 16594701 | `DP11.261002.005` | Android 17 QPR3 Beta 2 |  |  | `kodiak_beta` | 14.46 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261002.005-factory-d1635421.zip) |
 | 16521119 | `CP41.260831.016` | Android 17 QPR2 Beta 7 |  |  | `kodiak_beta` | 14.41 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-cp41.260831.016-factory-b503ab0c.zip) |
