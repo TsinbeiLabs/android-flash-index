@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-13 14:12 UTC",
+  "generated": "2026-12-02 01:38 UTC",
   "source": "https://flash.android.com/",
   "api": "https://flashstation-pa.clients6.google.com/v1/builds",
   "counts": {
-    "builds": 4247,
+    "builds": 4272,
     "products": 83,
     "active": 131
   },
@@ -296,6 +296,9 @@
     "Android 17 QPR3 Beta 4",
     "Android 17 QPR3 Beta 4 ARM64 GSI",
     "Android 17 QPR3 Beta 4 ARM64 GSI + GMS",
+    "Android 17 QPR3 Beta 5",
+    "Android 17 QPR3 Beta 5 ARM64 GSI",
+    "Android 17 QPR3 Beta 5 ARM64 GSI + GMS",
     "Android Canary Canary 202506",
     "Android Canary Canary 202507",
     "Android Canary Canary 202508",
@@ -702,6 +705,20 @@
     },
     {
       "product": "akita_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "akita_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261109.008-factory-ef525486.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3994727516
+    },
+    {
+      "product": "akita_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "akita_beta-user",
@@ -710,7 +727,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3976961882
     },
@@ -1903,6 +1920,18 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 3177323421
+    },
+    {
+      "product": "aosp_arm64",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "aosp_arm64-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-DP11.261109.008-17035420-a06d64a4.zip",
+      "track": "Android 17 QPR3 Beta 5",
+      "trackVersion": "ARM64 GSI",
+      "trackId": "cinnamonbun-qpr3-beta5-gsi",
+      "canary": false,
+      "active": false
     },
     {
       "product": "aosp_arm64",
@@ -4820,6 +4849,20 @@
     },
     {
       "product": "blazer_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "blazer_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-dp11.261109.008-factory-2a8a48d3.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 12569966910
+    },
+    {
+      "product": "blazer_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "blazer_beta-user",
@@ -4828,7 +4871,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 12618626613
     },
@@ -5639,6 +5682,20 @@
     },
     {
       "product": "bluejay_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "bluejay_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261109.008-factory-4bd2b6e5.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3800685169
+    },
+    {
+      "product": "bluejay_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "bluejay_beta-user",
@@ -5647,7 +5704,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3784244422
     },
@@ -8882,6 +8939,20 @@
     },
     {
       "product": "caiman_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "caiman_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261109.008-factory-c809c7d3.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4309333993
+    },
+    {
+      "product": "caiman_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "caiman_beta-user",
@@ -8890,7 +8961,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4313597876
     },
@@ -10709,6 +10780,20 @@
     },
     {
       "product": "cheetah_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "cheetah_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261109.008-factory-187bdb42.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3959689750
+    },
+    {
+      "product": "cheetah_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "cheetah_beta-user",
@@ -10717,7 +10802,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3943508469
     },
@@ -12753,6 +12838,20 @@
     },
     {
       "product": "comet_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "comet_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261109.008-factory-f8385f16.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4234125804
+    },
+    {
+      "product": "comet_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "comet_beta-user",
@@ -12761,7 +12860,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4238491066
     },
@@ -14909,6 +15008,20 @@
     },
     {
       "product": "cubs_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "cubs_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261109.008-factory-d20bc96b.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 15413782522
+    },
+    {
+      "product": "cubs_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "cubs_beta-user",
@@ -14917,7 +15030,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 15412782557
     },
@@ -15707,6 +15820,20 @@
     },
     {
       "product": "felix_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "felix_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261109.008-factory-18e2c730.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4032895005
+    },
+    {
+      "product": "felix_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "felix_beta-user",
@@ -15715,7 +15842,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4016645770
     },
@@ -18157,6 +18284,20 @@
     },
     {
       "product": "frankel_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "frankel_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.008-factory-6346934b.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 12582383089
+    },
+    {
+      "product": "frankel_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "frankel_beta-user",
@@ -18165,7 +18306,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 12631046893
     },
@@ -18927,6 +19068,20 @@
     },
     {
       "product": "grizzly_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "grizzly_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261109.008-factory-5cafa47b.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 15374531032
+    },
+    {
+      "product": "grizzly_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "grizzly_beta-user",
@@ -18935,7 +19090,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 15373502022
     },
@@ -19078,6 +19233,18 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 15510913759
+    },
+    {
+      "product": "gsi_gms_arm64",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "gsi_gms_arm64-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-DP11.261109.008-17035420-b08ce6a3.zip",
+      "track": "Android 17 QPR3 Beta 5",
+      "trackVersion": "ARM64 GSI + GMS",
+      "trackId": "cinnamonbun-qpr3-beta5-gsi-gms",
+      "canary": false,
+      "active": false
     },
     {
       "product": "gsi_gms_arm64",
@@ -20555,6 +20722,20 @@
     },
     {
       "product": "husky_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "husky_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-dp11.261109.008-factory-54eb20b6.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4047356861
+    },
+    {
+      "product": "husky_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "husky_beta-user",
@@ -20563,7 +20744,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4029585606
     },
@@ -22065,6 +22246,20 @@
     },
     {
       "product": "kodiak_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "kodiak_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261109.008-factory-83930ba7.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 15376615895
+    },
+    {
+      "product": "kodiak_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "kodiak_beta-user",
@@ -22073,7 +22268,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 15375459935
     },
@@ -22606,6 +22801,20 @@
     },
     {
       "product": "komodo_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "komodo_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-dp11.261109.008-factory-0854b644.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4313704049
+    },
+    {
+      "product": "komodo_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "komodo_beta-user",
@@ -22614,7 +22823,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4317939356
     },
@@ -24167,6 +24376,20 @@
     },
     {
       "product": "lynx_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "lynx_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261109.008-factory-c1d0c5eb.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3926867286
+    },
+    {
+      "product": "lynx_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "lynx_beta-user",
@@ -24175,7 +24398,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3910706088
     },
@@ -26085,6 +26308,20 @@
     },
     {
       "product": "mustang_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "mustang_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.008-factory-a13fd0d2.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 12573515108
+    },
+    {
+      "product": "mustang_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "mustang_beta-user",
@@ -26093,7 +26330,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 12622295766
     },
@@ -30554,6 +30791,20 @@
     },
     {
       "product": "panther_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "panther_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261109.008-factory-9f61f2b4.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3939618987
+    },
+    {
+      "product": "panther_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "panther_beta-user",
@@ -30562,7 +30813,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3923370356
     },
@@ -32955,6 +33206,20 @@
     },
     {
       "product": "rango_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "rango_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.008-factory-b7e9d4b5.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 12531693902
+    },
+    {
+      "product": "rango_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "rango_beta-user",
@@ -32963,7 +33228,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 12580318135
     },
@@ -38887,6 +39152,20 @@
     },
     {
       "product": "shiba_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "shiba_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261109.008-factory-a433e77c.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4038925705
+    },
+    {
+      "product": "shiba_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "shiba_beta-user",
@@ -38895,7 +39174,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4021168539
     },
@@ -40504,6 +40783,20 @@
     },
     {
       "product": "stallion_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "stallion_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261109.008-factory-28382901.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4459392667
+    },
+    {
+      "product": "stallion_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "stallion_beta-user",
@@ -40512,7 +40805,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4462656800
     },
@@ -41647,6 +41940,20 @@
     },
     {
       "product": "tangorpro_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "tangorpro_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261109.008-factory-17024ae3.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3868493153
+    },
+    {
+      "product": "tangorpro_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "tangorpro_beta-user",
@@ -41655,7 +41962,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3867243799
     },
@@ -43432,6 +43739,20 @@
     },
     {
       "product": "tegu_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "tegu_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-dp11.261109.008-factory-7532c64e.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4218527706
+    },
+    {
+      "product": "tegu_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "tegu_beta-user",
@@ -43440,7 +43761,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4180134852
     },
@@ -44692,6 +45013,20 @@
     },
     {
       "product": "tokay_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "tokay_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-dp11.261109.008-factory-0e31653e.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4306520284
+    },
+    {
+      "product": "tokay_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "tokay_beta-user",
@@ -44700,7 +45035,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4310755534
     },
@@ -46246,6 +46581,20 @@
     },
     {
       "product": "yogi_beta",
+      "buildId": "17035420",
+      "releaseName": "DP11.261109.008",
+      "target": "yogi_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261109.008-factory-7b46911f.zip",
+      "track": "Android 17 QPR3",
+      "trackVersion": "Beta 5",
+      "trackId": "cinnamonbun-qpr3-beta5",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 15262374462
+    },
+    {
+      "product": "yogi_beta",
       "buildId": "16847878",
       "releaseName": "DP11.261030.003",
       "target": "yogi_beta-user",
@@ -46254,7 +46603,7 @@
       "trackVersion": "Beta 4",
       "trackId": "cinnamonbun-qpr3-beta4",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 15261071856
     },

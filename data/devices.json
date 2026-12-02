@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-11 06:09 UTC",
+  "generated": "2026-12-02 01:38 UTC",
   "source": "https://flash.android.com/",
   "devices": [
     {
@@ -77,6 +77,7 @@
         "aosp_blazer_16k",
         "aosp_blazer_2_16k",
         "blazer_16k",
+        "blazer_16k_p3s",
         "blazer_2_16k",
         "blazer_2_angle",
         "blazer_2_desktop",
@@ -98,6 +99,7 @@
         "aosp_frankel_16k",
         "aosp_frankel_pkvm_experimental",
         "frankel_16k",
+        "frankel_16k_p3s",
         "frankel_angle",
         "frankel_angle_beta",
         "frankel_hsum",
@@ -115,6 +117,7 @@
         "aosp_mustang_2_16k",
         "aosp_mustang_pkvm_experimental",
         "mustang_16k",
+        "mustang_16k_p3s",
         "mustang_2_16k",
         "mustang_2_angle",
         "mustang_2_angle_beta",
@@ -313,6 +316,7 @@
       ],
       "bundleProducts": [
         "kodiak_16k",
+        "kodiak_16k_p3s",
         "kodiak_2_iris_q8",
         "kodiak_2_iris_stub",
         "kodiak_2_iris_v130",
@@ -346,6 +350,7 @@
       ],
       "bundleProducts": [
         "grizzly_16k",
+        "grizzly_16k_p3s",
         "grizzly_2_iris_q8",
         "grizzly_2_iris_stub",
         "grizzly_2_iris_v130",
@@ -363,6 +368,7 @@
       ],
       "bundleProducts": [
         "cubs_16k",
+        "cubs_16k_p3s",
         "cubs_iris_q8",
         "cubs_iris_stub",
         "cubs_iris_v130",

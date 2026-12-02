@@ -2,11 +2,12 @@
 
 Codenames: `yogi`
 
-19 build(s). Newest first.
+20 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
-| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  | **yes** | `yogi_beta` | 14.21 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261030.003-factory-72fd6286.zip) |
+| 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `yogi_beta` | 14.21 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261109.008-factory-7b46911f.zip) |
+| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `yogi_beta` | 14.21 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261030.003-factory-72fd6286.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `yogi_beta` | 7.62 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/yogi_beta-zp11.261016.008-factory-8b97b206.zip) |
 | 16745534 | `CP4A.261105.040.B2` |  |  |  | `yogi` |  | [zip](https://dl.google.com/dl/android/aosp/yogi-cp4a.261105.040.b2-factory-94806de4.zip) |
 | 16731845 | `CP4A.261105.040.D1` |  |  |  | `yogi` |  | [zip](https://dl.google.com/dl/android/aosp/yogi-cp4a.261105.040.d1-factory-80f03b7f.zip) |

@@ -2,11 +2,12 @@
 
 Codenames: `stallion`
 
-48 build(s). Newest first.
+49 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
-| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  | **yes** | `stallion_beta` | 4.16 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261030.003-factory-9f35b828.zip) |
+| 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `stallion_beta` | 4.15 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261109.008-factory-28382901.zip) |
+| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `stallion_beta` | 4.16 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261030.003-factory-9f35b828.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `stallion_beta` | 4.13 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/stallion_beta-zp11.261016.008-factory-ac3f7bd9.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `stallion_beta` | 4.17 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261016.003-factory-51dccede.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `stallion_beta` | 4.18 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp41.260831.019-factory-95d3c598.zip) |

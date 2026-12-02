@@ -2,11 +2,12 @@
 
 Codenames: `comet`, `comet23`
 
-131 build(s). Newest first.
+132 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
-| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  | **yes** | `comet_beta` | 3.95 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261030.003-factory-e72530d8.zip) |
+| 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `comet_beta` | 3.94 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261109.008-factory-f8385f16.zip) |
+| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `comet_beta` | 3.95 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261030.003-factory-e72530d8.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `comet_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/comet_beta-zp11.261016.008-factory-ab594f82.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `comet_beta` | 3.96 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261016.003-factory-c98c5685.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `comet_beta` | 3.94 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp41.260831.019-factory-abb04b45.zip) |

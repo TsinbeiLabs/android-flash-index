@@ -2,11 +2,12 @@
 
 Codenames: `kodiak`
 
-19 build(s). Newest first.
+20 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
-| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  | **yes** | `kodiak_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261030.003-factory-2cc3cf49.zip) |
+| 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `kodiak_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261109.008-factory-83930ba7.zip) |
+| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `kodiak_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261030.003-factory-2cc3cf49.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `kodiak_beta` | 7.73 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/kodiak_beta-zp11.261016.008-factory-21dd31fa.zip) |
 | 16745534 | `CP4A.261105.040.B2` |  |  |  | `kodiak` |  | [zip](https://dl.google.com/dl/android/aosp/kodiak-cp4a.261105.040.b2-factory-491ea908.zip) |
 | 16731845 | `CP4A.261105.040.D1` |  |  |  | `kodiak` |  | [zip](https://dl.google.com/dl/android/aosp/kodiak-cp4a.261105.040.d1-factory-b5914cd6.zip) |

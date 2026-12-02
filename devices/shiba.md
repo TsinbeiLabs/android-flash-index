@@ -2,11 +2,12 @@
 
 Codenames: `shiba`
 
-167 build(s). Newest first.
+168 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
-| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  | **yes** | `shiba_beta` | 3.75 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261030.003-factory-e981c4f5.zip) |
+| 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `shiba_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261109.008-factory-a433e77c.zip) |
+| 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `shiba_beta` | 3.75 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261030.003-factory-e981c4f5.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `shiba_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/shiba_beta-zp11.261016.008-factory-5ba95cfc.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `shiba_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261016.003-factory-0e196b5f.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `shiba_beta` | 3.75 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp41.260831.019-factory-a9c91a75.zip) |
