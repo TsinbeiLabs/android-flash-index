@@ -1,8 +1,8 @@
 # Android image index
 
-Generated 2026-12-02 01:38 UTC from [flash.android.com](https://flash.android.com/).
+Generated 2026-12-03 06:36 UTC from [flash.android.com](https://flash.android.com/).
 
-**4272** builds across **83** products, **46** devices with images.
+**4301** builds across **83** products, **46** devices with images.
 
 ## Active builds
 
@@ -165,15 +165,15 @@ Generated 2026-12-02 01:38 UTC from [flash.android.com](https://flash.android.co
 
 | Device | Codename | Builds | Newest |
 |---|---|---|---|
-| [Pixel 10 (frankel)](devices/frankel.md) | `frankel` | 89 | `DP11.261109.008` (17035420) |
-| [Pixel 10 Pro (blazer)](devices/blazer.md) | `blazer` | 89 | `DP11.261109.008` (17035420) |
-| [Pixel 10 Pro Fold (rango)](devices/rango.md) | `rango` | 82 | `DP11.261109.008` (17035420) |
-| [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `mustang` | 89 | `DP11.261109.008` (17035420) |
-| [Pixel 10a (stallion)](devices/stallion.md) | `stallion` | 49 | `DP11.261109.008` (17035420) |
-| [Pixel 11](devices/cubs.md) | `cubs` | 20 | `DP11.261109.008` (17035420) |
-| [Pixel 11 Pro](devices/grizzly.md) | `grizzly` | 20 | `DP11.261109.008` (17035420) |
-| [Pixel 11 Pro Fold](devices/yogi.md) | `yogi` | 20 | `DP11.261109.008` (17035420) |
-| [Pixel 11 Pro XL](devices/kodiak.md) | `kodiak` | 20 | `DP11.261109.008` (17035420) |
+| [Pixel 10 (frankel)](devices/frankel.md) | `frankel` | 90 | `DP11.261109.008` (17035420) |
+| [Pixel 10 Pro (blazer)](devices/blazer.md) | `blazer` | 90 | `DP11.261109.008` (17035420) |
+| [Pixel 10 Pro Fold (rango)](devices/rango.md) | `rango` | 83 | `DP11.261109.008` (17035420) |
+| [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `mustang` | 90 | `DP11.261109.008` (17035420) |
+| [Pixel 10a (stallion)](devices/stallion.md) | `stallion` | 50 | `DP11.261109.008` (17035420) |
+| [Pixel 11](devices/cubs.md) | `cubs` | 22 | `DP11.261109.008` (17035420) |
+| [Pixel 11 Pro](devices/grizzly.md) | `grizzly` | 22 | `DP11.261109.008` (17035420) |
+| [Pixel 11 Pro Fold](devices/yogi.md) | `yogi` | 22 | `DP11.261109.008` (17035420) |
+| [Pixel 11 Pro XL](devices/kodiak.md) | `kodiak` | 22 | `DP11.261109.008` (17035420) |
 | [Pixel 2 (walleye)](devices/walleye.md) | `walleye` | 56 | `RP1A.201005.004.A1` (6934943) |
 | [Pixel 2 XL (taimen)](devices/taimen.md) | `taimen` | 52 | `RP1A.201005.004.A1` (6934943) |
 | [Pixel 3 (blueline)](devices/blueline.md) | `blueline` | 112 | `SP1A.210812.016.C2` (8618562) |
@@ -186,22 +186,22 @@ Generated 2026-12-02 01:38 UTC from [flash.android.com](https://flash.android.co
 | [Pixel 4a (sunfish)](devices/sunfish.md) | `sunfish` | 1 | `TQ3A.230805.001.S2` (12655424) |
 | [Pixel 5 (redfin)](devices/redfin.md) | `redfin` | 128 | `UP1A.231105.001.B2` (11260668) |
 | [Pixel 5a with 5G (barbet)](devices/barbet.md) | `barbet` | 115 | `AP2A.240805.005.S4` (12281092) |
-| [Pixel 6 (oriole)](devices/oriole.md) | `oriole` | 261 | `CP3A.261005.002.A1` (16269273) |
-| [Pixel 6 Pro (raven)](devices/raven.md) | `raven` | 260 | `CP3A.261005.002.A1` (16269273) |
-| [Pixel 6a (bluejay)](devices/bluejay.md) | `bluejay` | 74 | `DP11.261109.008` (17035420) |
-| [Pixel 7 (panther)](devices/panther.md) | `panther` | 211 | `DP11.261109.008` (17035420) |
-| [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `cheetah` | 211 | `DP11.261109.008` (17035420) |
-| [Pixel 7a (lynx)](devices/lynx.md) | `lynx` | 179 | `DP11.261109.008` (17035420) |
-| [Pixel 8 (shiba)](devices/shiba.md) | `shiba` | 168 | `DP11.261109.008` (17035420) |
-| [Pixel 8 Pro (husky)](devices/husky.md) | `husky` | 169 | `DP11.261109.008` (17035420) |
-| [Pixel 8a (akita)](devices/akita.md) | `akita` | 139 | `DP11.261109.008` (17035420) |
-| [Pixel 9 (tokay)](devices/tokay.md) | `tokay` | 136 | `DP11.261109.008` (17035420) |
-| [Pixel 9 Pro (caiman)](devices/caiman.md) | `caiman` | 133 | `DP11.261109.008` (17035420) |
-| [Pixel 9 Pro Fold (comet)](devices/comet.md) | `comet` | 132 | `DP11.261109.008` (17035420) |
-| [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `komodo` | 134 | `DP11.261109.008` (17035420) |
-| [Pixel 9a (tegu)](devices/tegu.md) | `tegu` | 98 | `DP11.261109.008` (17035420) |
-| [Pixel Fold (felix)](devices/felix.md) | `felix` | 178 | `DP11.261109.008` (17035420) |
-| [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `tangorpro` | 153 | `DP11.261109.008` (17035420) |
+| [Pixel 6 (oriole)](devices/oriole.md) | `oriole` | 262 | `CP3A.261005.002.A2` (16701390) |
+| [Pixel 6 Pro (raven)](devices/raven.md) | `raven` | 261 | `CP3A.261005.002.A2` (16701390) |
+| [Pixel 6a (bluejay)](devices/bluejay.md) | `bluejay` | 75 | `DP11.261109.008` (17035420) |
+| [Pixel 7 (panther)](devices/panther.md) | `panther` | 212 | `DP11.261109.008` (17035420) |
+| [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `cheetah` | 212 | `DP11.261109.008` (17035420) |
+| [Pixel 7a (lynx)](devices/lynx.md) | `lynx` | 180 | `DP11.261109.008` (17035420) |
+| [Pixel 8 (shiba)](devices/shiba.md) | `shiba` | 169 | `DP11.261109.008` (17035420) |
+| [Pixel 8 Pro (husky)](devices/husky.md) | `husky` | 170 | `DP11.261109.008` (17035420) |
+| [Pixel 8a (akita)](devices/akita.md) | `akita` | 140 | `DP11.261109.008` (17035420) |
+| [Pixel 9 (tokay)](devices/tokay.md) | `tokay` | 137 | `DP11.261109.008` (17035420) |
+| [Pixel 9 Pro (caiman)](devices/caiman.md) | `caiman` | 134 | `DP11.261109.008` (17035420) |
+| [Pixel 9 Pro Fold (comet)](devices/comet.md) | `comet` | 133 | `DP11.261109.008` (17035420) |
+| [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `komodo` | 135 | `DP11.261109.008` (17035420) |
+| [Pixel 9a (tegu)](devices/tegu.md) | `tegu` | 99 | `DP11.261109.008` (17035420) |
+| [Pixel Fold (felix)](devices/felix.md) | `felix` | 179 | `DP11.261109.008` (17035420) |
+| [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `tangorpro` | 154 | `DP11.261109.008` (17035420) |
 | [Pixel Watch - Bluetooth/Wi-Fi (r11btwifi)](devices/r11btwifi.md) | `r11btwifi` | 34 | `BW1A.251005.003.W1` (14124465) |
 | [Pixel Watch - LTE (r11)](devices/r11.md) | `r11` | 38 | `BW1A.251005.003.W1` (14124465) |
 | [Pixel Watch 2 - Bluetooth/Wi-Fi (aurora)](devices/aurora.md) | `aurora` | 21 | `CP3A.260905.002.E1` (16053217) |

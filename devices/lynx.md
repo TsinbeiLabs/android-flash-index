@@ -2,11 +2,12 @@
 
 Codenames: `lynx`
 
-179 build(s). Newest first.
+180 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `lynx_beta` | 3.66 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261109.008-factory-c1d0c5eb.zip) |
+| 16937301 | `CP4A.261205.008.B2` |  |  |  | `lynx` |  | [zip](https://dl.google.com/dl/android/aosp/lynx-cp4a.261205.008.b2-factory-af7f74a7.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `lynx_beta` | 3.64 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261030.003-factory-a3e7520b.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `lynx_beta` | 3.63 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/lynx_beta-zp11.261016.008-factory-57c1c137.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `lynx_beta` | 3.66 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261016.003-factory-b0a8f9d8.zip) |

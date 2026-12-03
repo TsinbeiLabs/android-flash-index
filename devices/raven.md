@@ -2,10 +2,11 @@
 
 Codenames: `raven`
 
-260 build(s). Newest first.
+261 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 16701390 | `CP3A.261005.002.A2` |  |  |  | `raven` |  | [zip](https://dl.google.com/dl/android/aosp/raven-cp3a.261005.002.a2-factory-78abaa0f.zip) |
 | 16269273 | `CP3A.261005.002.A1` |  |  |  | `raven` |  | [zip](https://dl.google.com/dl/android/aosp/raven-cp3a.261005.002.a1-factory-2b76c8d1.zip) |
 | 16091614 | `CP3A.260905.009` |  |  |  | `raven` |  | [zip](https://dl.google.com/dl/android/aosp/raven-cp3a.260905.009-factory-f046da38.zip) |
 | 16064790 | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | **yes** | `raven_beta` | 3.48 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp31.260623.012-factory-61b11097.zip) |

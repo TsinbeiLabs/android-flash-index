@@ -2,11 +2,12 @@
 
 Codenames: `felix`
 
-178 build(s). Newest first.
+179 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `felix_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261109.008-factory-18e2c730.zip) |
+| 16937301 | `CP4A.261205.008.B2` |  |  |  | `felix` |  | [zip](https://dl.google.com/dl/android/aosp/felix-cp4a.261205.008.b2-factory-6241db11.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `felix_beta` | 3.74 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261030.003-factory-7490a198.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `felix_beta` | 3.73 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/felix_beta-zp11.261016.008-factory-b76dea96.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `felix_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261016.003-factory-f0a177d4.zip) |

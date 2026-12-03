@@ -1,12 +1,14 @@
 # Pixel 11 Pro Fold
 
-Codenames: `yogi`
+Codenames: `yogi`, `bloom`, `bloom_dev`
 
-20 build(s). Newest first.
+22 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `yogi_beta` | 14.21 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261109.008-factory-7b46911f.zip) |
+| 16938170 | `CP4A.261205.008.A2` |  |  |  | `yogi` |  | [zip](https://dl.google.com/dl/android/aosp/yogi-cp4a.261205.008.a2-factory-36fab332.zip) |
+| 16937301 | `CP4A.261205.008.B2` |  |  |  | `yogi` |  | [zip](https://dl.google.com/dl/android/aosp/yogi-cp4a.261205.008.b2-factory-7518f299.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `yogi_beta` | 14.21 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261030.003-factory-72fd6286.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `yogi_beta` | 7.62 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/yogi_beta-zp11.261016.008-factory-8b97b206.zip) |
 | 16745534 | `CP4A.261105.040.B2` |  |  |  | `yogi` |  | [zip](https://dl.google.com/dl/android/aosp/yogi-cp4a.261105.040.b2-factory-94806de4.zip) |

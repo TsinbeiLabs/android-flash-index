@@ -2,11 +2,12 @@
 
 Codenames: `tangorpro`
 
-153 build(s). Newest first.
+154 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `tangorpro_beta` | 3.60 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261109.008-factory-17024ae3.zip) |
+| 16937301 | `CP4A.261205.008.B2` |  |  |  | `tangorpro` |  | [zip](https://dl.google.com/dl/android/aosp/tangorpro-cp4a.261205.008.b2-factory-0b18094c.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `tangorpro_beta` | 3.60 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261030.003-factory-3ee3196e.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `tangorpro_beta` | 3.60 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/tangorpro_beta-zp11.261016.008-factory-ca548b89.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `tangorpro_beta` | 3.63 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261016.003-factory-2ae15424.zip) |

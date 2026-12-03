@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02 01:38 UTC",
+  "generated": "2026-12-03 06:36 UTC",
   "source": "https://flash.android.com/",
   "devices": [
     {
@@ -306,13 +306,17 @@
         "kodiak_iris_q8",
         "kodiak_iris_stub",
         "kodiak_iris_v130",
-        "kodiak_ssu_experimental"
+        "kodiak_ssu_experimental",
+        "mocha",
+        "mocha_dev"
       ]
     },
     {
       "displayName": "Pixel 11 Pro XL",
       "codenames": [
-        "kodiak"
+        "kodiak",
+        "mocha",
+        "mocha_dev"
       ],
       "bundleProducts": [
         "kodiak_16k",
@@ -324,7 +328,9 @@
         "kodiak_iris_q8",
         "kodiak_iris_stub",
         "kodiak_iris_v130",
-        "kodiak_ssu_experimental"
+        "kodiak_ssu_experimental",
+        "mocha",
+        "mocha_dev"
       ]
     },
     {
@@ -333,6 +339,8 @@
         "grizzly_2"
       ],
       "bundleProducts": [
+        "gesha",
+        "gesha_dev",
         "grizzly_2_iris_q8",
         "grizzly_2_iris_stub",
         "grizzly_2_iris_v130",
@@ -346,9 +354,13 @@
     {
       "displayName": "Pixel 11 Pro",
       "codenames": [
-        "grizzly"
+        "grizzly",
+        "gesha",
+        "gesha_dev"
       ],
       "bundleProducts": [
+        "gesha",
+        "gesha_dev",
         "grizzly_16k",
         "grizzly_16k_p3s",
         "grizzly_2_iris_q8",
@@ -364,9 +376,13 @@
     {
       "displayName": "Pixel 11",
       "codenames": [
-        "cubs"
+        "cubs",
+        "bourbon",
+        "bourbon_dev"
       ],
       "bundleProducts": [
+        "bourbon",
+        "bourbon_dev",
         "cubs_16k",
         "cubs_16k_p3s",
         "cubs_iris_q8",
@@ -378,9 +394,13 @@
     {
       "displayName": "Pixel 11 Pro Fold",
       "codenames": [
-        "yogi"
+        "yogi",
+        "bloom",
+        "bloom_dev"
       ],
       "bundleProducts": [
+        "bloom",
+        "bloom_dev",
         "yogi_16k",
         "yogi_iris_q8",
         "yogi_iris_stub",

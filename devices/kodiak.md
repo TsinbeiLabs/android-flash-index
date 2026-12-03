@@ -1,12 +1,14 @@
 # Pixel 11 Pro XL
 
-Codenames: `kodiak`
+Codenames: `kodiak`, `mocha`, `mocha_dev`
 
-20 build(s). Newest first.
+22 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `kodiak_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261109.008-factory-83930ba7.zip) |
+| 16938170 | `CP4A.261205.008.A2` |  |  |  | `kodiak` |  | [zip](https://dl.google.com/dl/android/aosp/kodiak-cp4a.261205.008.a2-factory-c6f02b02.zip) |
+| 16937301 | `CP4A.261205.008.B2` |  |  |  | `kodiak` |  | [zip](https://dl.google.com/dl/android/aosp/kodiak-cp4a.261205.008.b2-factory-699c503a.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `kodiak_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261030.003-factory-2cc3cf49.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `kodiak_beta` | 7.73 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/kodiak_beta-zp11.261016.008-factory-21dd31fa.zip) |
 | 16745534 | `CP4A.261105.040.B2` |  |  |  | `kodiak` |  | [zip](https://dl.google.com/dl/android/aosp/kodiak-cp4a.261105.040.b2-factory-491ea908.zip) |

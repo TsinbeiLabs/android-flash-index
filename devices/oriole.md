@@ -2,10 +2,11 @@
 
 Codenames: `oriole`
 
-261 build(s). Newest first.
+262 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 16701390 | `CP3A.261005.002.A2` |  |  |  | `oriole` |  | [zip](https://dl.google.com/dl/android/aosp/oriole-cp3a.261005.002.a2-factory-3213dfd8.zip) |
 | 16269273 | `CP3A.261005.002.A1` |  |  |  | `oriole` |  | [zip](https://dl.google.com/dl/android/aosp/oriole-cp3a.261005.002.a1-factory-1257b58e.zip) |
 | 16091614 | `CP3A.260905.009` |  |  |  | `oriole` |  | [zip](https://dl.google.com/dl/android/aosp/oriole-cp3a.260905.009-factory-2826f633.zip) |
 | 16064790 | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | **yes** | `oriole_beta` | 3.47 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp31.260623.012-factory-d3240665.zip) |

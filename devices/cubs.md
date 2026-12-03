@@ -1,12 +1,14 @@
 # Pixel 11
 
-Codenames: `cubs`
+Codenames: `cubs`, `bourbon`, `bourbon_dev`
 
-20 build(s). Newest first.
+22 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `cubs_beta` | 14.36 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261109.008-factory-d20bc96b.zip) |
+| 16938170 | `CP4A.261205.008.A2` |  |  |  | `cubs` |  | [zip](https://dl.google.com/dl/android/aosp/cubs-cp4a.261205.008.a2-factory-bfdcd586.zip) |
+| 16937301 | `CP4A.261205.008.B2` |  |  |  | `cubs` |  | [zip](https://dl.google.com/dl/android/aosp/cubs-cp4a.261205.008.b2-factory-3d9b83d6.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `cubs_beta` | 14.35 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261030.003-factory-61e4c3cd.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `cubs_beta` | 7.76 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/cubs_beta-zp11.261016.008-factory-901257f0.zip) |
 | 16745534 | `CP4A.261105.040.B2` |  |  |  | `cubs` |  | [zip](https://dl.google.com/dl/android/aosp/cubs-cp4a.261105.040.b2-factory-cc7a5fe3.zip) |

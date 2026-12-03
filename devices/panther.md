@@ -2,11 +2,12 @@
 
 Codenames: `panther`
 
-211 build(s). Newest first.
+212 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `panther_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261109.008-factory-9f61f2b4.zip) |
+| 16937301 | `CP4A.261205.008.B2` |  |  |  | `panther` |  | [zip](https://dl.google.com/dl/android/aosp/panther-cp4a.261205.008.b2-factory-1d28fc53.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `panther_beta` | 3.65 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261030.003-factory-8f718b3a.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `panther_beta` | 3.65 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/panther_beta-zp11.261016.008-factory-b3315e03.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `panther_beta` | 3.68 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261016.003-factory-2b6c2c31.zip) |

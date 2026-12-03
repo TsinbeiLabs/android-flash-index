@@ -1,12 +1,14 @@
 # Pixel 11 Pro
 
-Codenames: `grizzly`
+Codenames: `grizzly`, `gesha`, `gesha_dev`
 
-20 build(s). Newest first.
+22 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `grizzly_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261109.008-factory-5cafa47b.zip) |
+| 16938170 | `CP4A.261205.008.A2` |  |  |  | `grizzly` |  | [zip](https://dl.google.com/dl/android/aosp/grizzly-cp4a.261205.008.a2-factory-054cebb5.zip) |
+| 16937301 | `CP4A.261205.008.B2` |  |  |  | `grizzly` |  | [zip](https://dl.google.com/dl/android/aosp/grizzly-cp4a.261205.008.b2-factory-9702efe9.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `grizzly_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261030.003-factory-ebf05176.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `grizzly_beta` | 7.72 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/grizzly_beta-zp11.261016.008-factory-9c4cf500.zip) |
 | 16745534 | `CP4A.261105.040.B2` |  |  |  | `grizzly` |  | [zip](https://dl.google.com/dl/android/aosp/grizzly-cp4a.261105.040.b2-factory-dc23ec13.zip) |
