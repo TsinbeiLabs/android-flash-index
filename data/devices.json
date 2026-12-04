@@ -308,7 +308,8 @@
         "kodiak_iris_v130",
         "kodiak_ssu_experimental",
         "mocha",
-        "mocha_dev"
+        "mocha_dev",
+        "mosscap"
       ]
     },
     {
@@ -330,7 +331,8 @@
         "kodiak_iris_v130",
         "kodiak_ssu_experimental",
         "mocha",
-        "mocha_dev"
+        "mocha_dev",
+        "mosscap"
       ]
     },
     {
@@ -348,7 +350,8 @@
         "grizzly_iris_q8",
         "grizzly_iris_stub",
         "grizzly_iris_v130",
-        "grizzly_ssu_experimental"
+        "grizzly_ssu_experimental",
+        "mosscap"
       ]
     },
     {
@@ -370,7 +373,8 @@
         "grizzly_iris_q8",
         "grizzly_iris_stub",
         "grizzly_iris_v130",
-        "grizzly_ssu_experimental"
+        "grizzly_ssu_experimental",
+        "mosscap"
       ]
     },
     {
@@ -388,7 +392,8 @@
         "cubs_iris_q8",
         "cubs_iris_stub",
         "cubs_iris_v130",
-        "cubs_ssu_experimental"
+        "cubs_ssu_experimental",
+        "mosscap"
       ]
     },
     {
@@ -401,6 +406,7 @@
       "bundleProducts": [
         "bloom",
         "bloom_dev",
+        "mosscap",
         "yogi_16k",
         "yogi_iris_q8",
         "yogi_iris_stub",
