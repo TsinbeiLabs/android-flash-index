@@ -2,10 +2,11 @@
 
 Codenames: `rango`
 
-83 build(s). Newest first.
+84 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `rango_beta` | 11.68 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261120.006-factory-bdc2a8b7.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `rango_beta` | 11.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.008-factory-b7e9d4b5.zip) |
 | 16940461 | `CP4A.261205.008.B3` |  |  |  | `rango` |  | [zip](https://dl.google.com/dl/android/aosp/rango-cp4a.261205.008.b3-factory-72696ce7.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `rango_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261030.003-factory-e941d485.zip) |

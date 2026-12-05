@@ -2,10 +2,11 @@
 
 Codenames: `akita`
 
-140 build(s). Newest first.
+141 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `akita_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/akita_beta-dp21.261120.006-factory-48d4dbee.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `akita_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261109.008-factory-ef525486.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `akita` |  | [zip](https://dl.google.com/dl/android/aosp/akita-cp4a.261205.008.b2-factory-004e5f3a.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `akita_beta` | 3.70 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261030.003-factory-a2b281a5.zip) |

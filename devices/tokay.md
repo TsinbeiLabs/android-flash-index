@@ -2,10 +2,11 @@
 
 Codenames: `tokay`
 
-137 build(s). Newest first.
+138 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `tokay_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/tokay_beta-dp21.261120.006-factory-96025d2e.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `tokay_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-dp11.261109.008-factory-0e31653e.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `tokay` |  | [zip](https://dl.google.com/dl/android/aosp/tokay-cp4a.261205.008.b2-factory-47c089b6.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `tokay_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-dp11.261030.003-factory-268ea57d.zip) |

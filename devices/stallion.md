@@ -2,10 +2,11 @@
 
 Codenames: `stallion`
 
-50 build(s). Newest first.
+51 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `stallion_beta` | 4.15 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/stallion_beta-dp21.261120.006-factory-f7cb9098.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `stallion_beta` | 4.15 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261109.008-factory-28382901.zip) |
 | 16951543 | `CP4A.261205.008.B4` |  |  |  | `stallion` |  | [zip](https://dl.google.com/dl/android/aosp/stallion-cp4a.261205.008.b4-factory-1286adac.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `stallion_beta` | 4.16 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261030.003-factory-9f35b828.zip) |

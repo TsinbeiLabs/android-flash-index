@@ -2,10 +2,11 @@
 
 Codenames: `kodiak`, `mocha`, `mocha_dev`
 
-22 build(s). Newest first.
+23 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `kodiak_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/kodiak_beta-dp21.261120.006-factory-0b25b0fe.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `kodiak_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261109.008-factory-83930ba7.zip) |
 | 16938170 | `CP4A.261205.008.A2` |  |  |  | `kodiak` |  | [zip](https://dl.google.com/dl/android/aosp/kodiak-cp4a.261205.008.a2-factory-c6f02b02.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `kodiak` |  | [zip](https://dl.google.com/dl/android/aosp/kodiak-cp4a.261205.008.b2-factory-699c503a.zip) |

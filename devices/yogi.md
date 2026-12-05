@@ -2,10 +2,11 @@
 
 Codenames: `yogi`, `bloom`, `bloom_dev`
 
-22 build(s). Newest first.
+23 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `yogi_beta` | 14.21 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/yogi_beta-dp21.261120.006-factory-8facb5a2.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `yogi_beta` | 14.21 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261109.008-factory-7b46911f.zip) |
 | 16938170 | `CP4A.261205.008.A2` |  |  |  | `yogi` |  | [zip](https://dl.google.com/dl/android/aosp/yogi-cp4a.261205.008.a2-factory-36fab332.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `yogi` |  | [zip](https://dl.google.com/dl/android/aosp/yogi-cp4a.261205.008.b2-factory-7518f299.zip) |
