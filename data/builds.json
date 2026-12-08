@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-05 15:21 UTC",
+  "generated": "2026-12-08 17:52 UTC",
   "source": "https://flash.android.com/",
   "api": "https://flashstation-pa.clients6.google.com/v1/builds",
   "counts": {
-    "builds": 4325,
+    "builds": 4333,
     "products": 83,
     "active": 153
   },
@@ -19195,6 +19195,20 @@
     },
     {
       "product": "goteria",
+      "buildId": "16806223",
+      "releaseName": "CP4A.261205.006.J1",
+      "target": "goteria-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/goteria-cp4a.261205.006.j1-factory-4ac11127.zip"
+    },
+    {
+      "product": "goteria",
+      "buildId": "16767904",
+      "releaseName": "CP4A.261205.006",
+      "target": "goteria-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/goteria-cp4a.261205.006-factory-ae0d2e71.zip"
+    },
+    {
+      "product": "goteria",
       "buildId": "15989242",
       "releaseName": "CP3A.260905.002",
       "target": "goteria-user",
@@ -26286,6 +26300,13 @@
     },
     {
       "product": "menari_btwifi",
+      "buildId": "16767904",
+      "releaseName": "CP4A.261205.006",
+      "target": "menari_btwifi-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/menari_btwifi-cp4a.261205.006-factory-d01e0f3c.zip"
+    },
+    {
+      "product": "menari_btwifi",
       "buildId": "15989242",
       "releaseName": "CP3A.260905.002",
       "target": "menari_btwifi-user",
@@ -26325,6 +26346,20 @@
       "releaseName": "BD5A.250325.139.A1",
       "target": "menari_btwifi-user",
       "factoryImageUrl": "https://dl.google.com/dl/android/aosp/menari_btwifi-bd5a.250325.139.a1-factory-7e7b0b38.zip"
+    },
+    {
+      "product": "menari_lte",
+      "buildId": "16806223",
+      "releaseName": "CP4A.261205.006.J1",
+      "target": "menari_lte-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/menari_lte-cp4a.261205.006.j1-factory-1c63a567.zip"
+    },
+    {
+      "product": "menari_lte",
+      "buildId": "16767904",
+      "releaseName": "CP4A.261205.006",
+      "target": "menari_lte-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/menari_lte-cp4a.261205.006-factory-d91e872f.zip"
     },
     {
       "product": "menari_lte",
@@ -39018,6 +39053,20 @@
     },
     {
       "product": "seluna",
+      "buildId": "16806223",
+      "releaseName": "CP4A.261205.006.J1",
+      "target": "seluna-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/seluna-cp4a.261205.006.j1-factory-7cee8d0d.zip"
+    },
+    {
+      "product": "seluna",
+      "buildId": "16767904",
+      "releaseName": "CP4A.261205.006",
+      "target": "seluna-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/seluna-cp4a.261205.006-factory-f115be2c.zip"
+    },
+    {
+      "product": "seluna",
       "buildId": "15989242",
       "releaseName": "CP3A.260905.002",
       "target": "seluna-user",
@@ -41031,6 +41080,13 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 2764009288
+    },
+    {
+      "product": "solios",
+      "buildId": "16767904",
+      "releaseName": "CP4A.261205.006",
+      "target": "solios-user",
+      "factoryImageUrl": "https://dl.google.com/dl/android/aosp/solios-cp4a.261205.006-factory-41a0511f.zip"
     },
     {
       "product": "solios",

@@ -1,8 +1,8 @@
 # Android image index
 
-Generated 2026-12-05 15:21 UTC from [flash.android.com](https://flash.android.com/).
+Generated 2026-12-08 17:52 UTC from [flash.android.com](https://flash.android.com/).
 
-**4325** builds across **83** products, **46** devices with images.
+**4333** builds across **83** products, **46** devices with images.
 
 ## Active builds
 
@@ -228,11 +228,11 @@ Generated 2026-12-05 15:21 UTC from [flash.android.com](https://flash.android.co
 | [Pixel Watch - LTE (r11)](devices/r11.md) | `r11` | 38 | `BW1A.251005.003.W1` (14124465) |
 | [Pixel Watch 2 - Bluetooth/Wi-Fi (aurora)](devices/aurora.md) | `aurora` | 21 | `CP3A.260905.002.E1` (16053217) |
 | [Pixel Watch 2 - LTE (eos)](devices/eos.md) | `eos` | 25 | `CP3A.260905.002.E1` (16053217) |
-| [Pixel Watch 3 - Bluetooth/Wi-Fi (solios)](devices/solios.md) | `solios` | 11 | `CP3A.260905.002` (15989242) |
-| [Pixel Watch 3 - LTE (seluna)](devices/seluna.md) | `seluna` | 13 | `CP3A.260905.002` (15989242) |
-| [Pixel Watch 4 (Bluetooth/Wi-Fi)](devices/menari_btwifi.md) | `menari_btwifi` | 6 | `CP3A.260905.002` (15989242) |
-| [Pixel Watch 4 (LTE)](devices/menari_lte.md) | `menari_lte` | 6 | `CP3A.260905.002` (15989242) |
-| [Pixel Watch 5 (goteria)](devices/goteria.md) | `goteria` | 2 | `CP3A.260905.002` (15989242) |
+| [Pixel Watch 3 - Bluetooth/Wi-Fi (solios)](devices/solios.md) | `solios` | 12 | `CP4A.261205.006` (16767904) |
+| [Pixel Watch 3 - LTE (seluna)](devices/seluna.md) | `seluna` | 15 | `CP4A.261205.006.J1` (16806223) |
+| [Pixel Watch 4 (Bluetooth/Wi-Fi)](devices/menari_btwifi.md) | `menari_btwifi` | 7 | `CP4A.261205.006` (16767904) |
+| [Pixel Watch 4 (LTE)](devices/menari_lte.md) | `menari_lte` | 8 | `CP4A.261205.006.J1` (16806223) |
+| [Pixel Watch 5 (goteria)](devices/goteria.md) | `goteria` | 4 | `CP4A.261205.006.J1` (16806223) |
 
 ---
 

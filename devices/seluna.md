@@ -2,10 +2,12 @@
 
 Codenames: `seluna`, `selene`, `luna`
 
-13 build(s). Newest first.
+15 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 16806223 | `CP4A.261205.006.J1` |  |  |  | `seluna` |  | [zip](https://dl.google.com/dl/android/aosp/seluna-cp4a.261205.006.j1-factory-7cee8d0d.zip) |
+| 16767904 | `CP4A.261205.006` |  |  |  | `seluna` |  | [zip](https://dl.google.com/dl/android/aosp/seluna-cp4a.261205.006-factory-f115be2c.zip) |
 | 15989242 | `CP3A.260905.002` |  |  |  | `seluna` |  | [zip](https://dl.google.com/dl/android/aosp/seluna-cp3a.260905.002-factory-f290bb74.zip) |
 | 15396591 | `CP2A.260603.001` |  |  |  | `seluna` |  | [zip](https://dl.google.com/dl/android/aosp/seluna-cp2a.260603.001-factory-3d9dfb0e.zip) |
 | 14949561 | `CP1A.260305.014.W4` |  |  |  | `seluna` |  | [zip](https://dl.google.com/dl/android/aosp/seluna-cp1a.260305.014.w4-factory-44d2526b.zip) |

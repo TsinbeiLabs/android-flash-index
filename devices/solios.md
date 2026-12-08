@@ -2,10 +2,11 @@
 
 Codenames: `solios`, `helios`, `sol`
 
-11 build(s). Newest first.
+12 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 16767904 | `CP4A.261205.006` |  |  |  | `solios` |  | [zip](https://dl.google.com/dl/android/aosp/solios-cp4a.261205.006-factory-41a0511f.zip) |
 | 15989242 | `CP3A.260905.002` |  |  |  | `solios` |  | [zip](https://dl.google.com/dl/android/aosp/solios-cp3a.260905.002-factory-a05af390.zip) |
 | 15396605 | `CP2A.260603.001.S1` |  |  |  | `solios` |  | [zip](https://dl.google.com/dl/android/aosp/solios-cp2a.260603.001.s1-factory-d203665c.zip) |
 | 14857910 | `CP1A.260305.014.W2` |  |  |  | `solios` |  | [zip](https://dl.google.com/dl/android/aosp/solios-cp1a.260305.014.w2-factory-1556356b.zip) |
