@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-08 17:52 UTC",
+  "generated": "2026-12-10 22:09 UTC",
   "source": "https://flash.android.com/",
   "api": "https://flashstation-pa.clients6.google.com/v1/builds",
   "counts": {
-    "builds": 4333,
+    "builds": 4335,
     "products": 83,
     "active": 153
   },
@@ -257,6 +257,8 @@
     "Android 17 QPR1 Beta 9",
     "Android 17 QPR1 Beta 9 ARM64 GSI",
     "Android 17 QPR1 Beta 9 ARM64 GSI + GMS",
+    "Android 17 QPR2 ARM64 GSI",
+    "Android 17 QPR2 ARM64 GSI + GMS",
     "Android 17 QPR2 Beta 1",
     "Android 17 QPR2 Beta 1 ARM64 GSI",
     "Android 17 QPR2 Beta 1 ARM64 GSI + GMS",
@@ -1966,6 +1968,18 @@
       "track": "Android 17 QPR3 Beta 5",
       "trackVersion": "ARM64 GSI",
       "trackId": "cinnamonbun-qpr3-beta5-gsi",
+      "canary": false,
+      "active": false
+    },
+    {
+      "product": "aosp_arm64",
+      "buildId": "16984108",
+      "releaseName": "CP4A.261205.010",
+      "target": "aosp_arm64-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-CP4A.261205.010-16984108-d7a143cd.zip",
+      "track": "Android 17 QPR2",
+      "trackVersion": "ARM64 GSI",
+      "trackId": "cinnamonbun-qpr2-gsi",
       "canary": false,
       "active": false
     },
@@ -19494,6 +19508,18 @@
       "track": "Android 17 QPR3 Beta 5",
       "trackVersion": "ARM64 GSI + GMS",
       "trackId": "cinnamonbun-qpr3-beta5-gsi-gms",
+      "canary": false,
+      "active": false
+    },
+    {
+      "product": "gsi_gms_arm64",
+      "buildId": "16984108",
+      "releaseName": "CP4A.261205.010",
+      "target": "gsi_gms_arm64-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-CP4A.261205.010-16984108-9f271aa6.zip",
+      "track": "Android 17 QPR2",
+      "trackVersion": "ARM64 GSI + GMS",
+      "trackId": "cinnamonbun-qpr2-gsi-gms",
       "canary": false,
       "active": false
     },
