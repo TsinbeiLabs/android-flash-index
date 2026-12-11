@@ -2,12 +2,13 @@
 
 Codenames: `akita`
 
-141 build(s). Newest first.
+142 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  | **yes** | `akita_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261109.008.a1-factory-d635b3fb.zip) |
 | 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `akita_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/akita_beta-dp21.261120.006-factory-48d4dbee.zip) |
-| 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `akita_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261109.008-factory-ef525486.zip) |
+| 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `akita_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261109.008-factory-ef525486.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `akita` |  | [zip](https://dl.google.com/dl/android/aosp/akita-cp4a.261205.008.b2-factory-004e5f3a.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `akita_beta` | 3.70 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261030.003-factory-a2b281a5.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `akita_beta` | 3.68 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/akita_beta-zp11.261016.008-factory-4286cfdf.zip) |

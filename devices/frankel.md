@@ -2,12 +2,13 @@
 
 Codenames: `frankel`
 
-91 build(s). Newest first.
+92 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  | **yes** | `frankel_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.008.a1-factory-80c5d3cf.zip) |
 | 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `frankel_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/frankel_beta-dp21.261120.006-factory-ef4746d4.zip) |
-| 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  | **yes** | `frankel_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.008-factory-6346934b.zip) |
+| 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `frankel_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.008-factory-6346934b.zip) |
 | 16940461 | `CP4A.261205.008.B3` |  |  |  | `frankel` |  | [zip](https://dl.google.com/dl/android/aosp/frankel-cp4a.261205.008.b3-factory-0705902e.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `frankel_beta` | 11.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261030.003-factory-e8266844.zip) |
 | 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `frankel_beta` | 5.38 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/frankel_beta-zp11.261016.008-factory-45c8c8f8.zip) |
