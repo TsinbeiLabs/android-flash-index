@@ -2,16 +2,17 @@
 
 Codenames: `mustang`, `mustang_2`
 
-92 build(s). Newest first.
+93 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  | **yes** | `mustang_beta` | 11.71 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.008.a1-factory-7f5de01a.zip) |
+| 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `mustang_beta` | 5.29 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/mustang_beta-zp11.261120.006-factory-4c3750eb.zip) |
 | 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `mustang_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/mustang_beta-dp21.261120.006-factory-153e4e6f.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `mustang_beta` | 11.71 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.008-factory-a13fd0d2.zip) |
 | 16940461 | `CP4A.261205.008.B3` |  |  |  | `mustang` |  | [zip](https://dl.google.com/dl/android/aosp/mustang-cp4a.261205.008.b3-factory-256b98d7.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `mustang_beta` | 11.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261030.003-factory-734d8bfd.zip) |
-| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `mustang_beta` | 5.37 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/mustang_beta-zp11.261016.008-factory-bd0f5f89.zip) |
+| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes |  | `mustang_beta` | 5.37 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/mustang_beta-zp11.261016.008-factory-bd0f5f89.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `mustang_beta` | 11.79 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261016.003-factory-da0d5828.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `mustang_beta` | 10.65 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp41.260831.019-factory-cd8c4c81.zip) |
 | 16594701 | `DP11.261002.005` | Android 17 QPR3 Beta 2 |  |  | `mustang_beta` | 10.66 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261002.005-factory-7b3213ae.zip) |

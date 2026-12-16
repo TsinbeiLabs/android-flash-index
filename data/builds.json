@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-11 23:01 UTC",
+  "generated": "2026-12-16 02:01 UTC",
   "source": "https://flash.android.com/",
   "api": "https://flashstation-pa.clients6.google.com/v1/builds",
   "counts": {
-    "builds": 4360,
+    "builds": 4384,
     "products": 83,
     "active": 153
   },
@@ -325,6 +325,7 @@
     "Android Canary Canary 202609",
     "Android Canary Canary 202610",
     "Android Canary Canary 202611",
+    "Android Canary Canary 202612",
     "Canary 202508 ARM64 GSI",
     "Canary 202509 ARM64 GSI",
     "Canary 202510 ARM64 GSI",
@@ -341,6 +342,7 @@
     "Canary 202609 ARM64 GSI",
     "Canary 202610 ARM64 GSI",
     "Canary 202611 ARM64 GSI",
+    "Canary 202612 ARM64 GSI",
     "Privacy Sandbox on Android 13 Developer Preview 6",
     "Privacy Sandbox on Android 13 Developer Preview 7",
     "Privacy Sandbox on Android 14 Developer Preview 8",
@@ -734,6 +736,20 @@
     },
     {
       "product": "akita_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "akita_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/akita_beta-zp11.261120.006-factory-0d9bfd86.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3975230303
+    },
+    {
+      "product": "akita_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "akita_beta-user",
@@ -784,7 +800,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3948474144
     },
@@ -1973,6 +1989,18 @@
       "track": "Android 17 QPR3 Beta 5.1",
       "trackVersion": "ARM64 GSI",
       "trackId": "cinnamonbun-qpr3-beta5.1-gsi",
+      "canary": false,
+      "active": false
+    },
+    {
+      "product": "aosp_arm64",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "aosp_arm64-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/gsi/aosp_arm64-exp-ZP11.261120.006-17159518-28fa3ad4.zip",
+      "track": "Canary 202612",
+      "trackVersion": "ARM64 GSI",
+      "trackId": "canary-202612-gsi",
       "canary": false,
       "active": false
     },
@@ -4949,6 +4977,20 @@
     },
     {
       "product": "blazer_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "blazer_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/blazer_beta-zp11.261120.006-factory-6551cdc0.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 5681588959
+    },
+    {
+      "product": "blazer_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "blazer_beta-user",
@@ -4999,7 +5041,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 5764116966
     },
@@ -5817,6 +5859,20 @@
     },
     {
       "product": "bluejay_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "bluejay_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/bluejay_beta-zp11.261120.006-factory-530e4111.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3788486135
+    },
+    {
+      "product": "bluejay_beta",
       "buildId": "17035420",
       "releaseName": "DP11.261109.008",
       "target": "bluejay_beta-user",
@@ -5853,7 +5909,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3773460980
     },
@@ -9095,6 +9151,20 @@
     },
     {
       "product": "caiman_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "caiman_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/caiman_beta-zp11.261120.006-factory-3a08a74f.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4290158911
+    },
+    {
+      "product": "caiman_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "caiman_beta-user",
@@ -9145,7 +9215,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4285364317
     },
@@ -10971,6 +11041,20 @@
     },
     {
       "product": "cheetah_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "cheetah_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/cheetah_beta-zp11.261120.006-factory-68506acb.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3944705256
+    },
+    {
+      "product": "cheetah_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "cheetah_beta-user",
@@ -11021,7 +11105,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3933940032
     },
@@ -13064,6 +13148,20 @@
     },
     {
       "product": "comet_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "comet_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/comet_beta-zp11.261120.006-factory-9d902b01.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4316330667
+    },
+    {
+      "product": "comet_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "comet_beta-user",
@@ -13114,7 +13212,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4312818815
     },
@@ -15276,6 +15374,20 @@
     },
     {
       "product": "cubs_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "cubs_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/cubs_beta-zp11.261120.006-factory-b8bc53f2.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 8276682047
+    },
+    {
+      "product": "cubs_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "cubs_beta-user",
@@ -15326,7 +15438,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 8333655328
     },
@@ -16123,6 +16235,20 @@
     },
     {
       "product": "felix_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "felix_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/felix_beta-zp11.261120.006-factory-7543c0df.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4022133619
+    },
+    {
+      "product": "felix_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "felix_beta-user",
@@ -16173,7 +16299,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4007203187
     },
@@ -18622,6 +18748,20 @@
     },
     {
       "product": "frankel_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "frankel_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/frankel_beta-zp11.261120.006-factory-265c71fb.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 5693991146
+    },
+    {
+      "product": "frankel_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "frankel_beta-user",
@@ -18672,7 +18812,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 5776542221
     },
@@ -19462,6 +19602,20 @@
     },
     {
       "product": "grizzly_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "grizzly_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/grizzly_beta-zp11.261120.006-factory-dbace35b.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 8237444802
+    },
+    {
+      "product": "grizzly_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "grizzly_beta-user",
@@ -19512,7 +19666,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 8294363847
     },
@@ -21187,6 +21341,20 @@
     },
     {
       "product": "husky_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "husky_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/husky_beta-zp11.261120.006-factory-b81fa91f.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4041124655
+    },
+    {
+      "product": "husky_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "husky_beta-user",
@@ -21237,7 +21405,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4006578664
     },
@@ -22753,6 +22921,20 @@
     },
     {
       "product": "kodiak_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "kodiak_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/kodiak_beta-zp11.261120.006-factory-e56338cc.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 8239406702
+    },
+    {
+      "product": "kodiak_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "kodiak_beta-user",
@@ -22803,7 +22985,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 8296317663
     },
@@ -23343,6 +23525,20 @@
     },
     {
       "product": "komodo_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "komodo_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/komodo_beta-zp11.261120.006-factory-565fb284.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4302935879
+    },
+    {
+      "product": "komodo_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "komodo_beta-user",
@@ -23393,7 +23589,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4289707876
     },
@@ -24953,6 +25149,20 @@
     },
     {
       "product": "lynx_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "lynx_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/lynx_beta-zp11.261120.006-factory-80d257f0.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3911848328
+    },
+    {
+      "product": "lynx_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "lynx_beta-user",
@@ -25003,7 +25213,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3901205615
     },
@@ -26941,6 +27151,20 @@
     },
     {
       "product": "mustang_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "mustang_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/mustang_beta-zp11.261120.006-factory-4c3750eb.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 5685284071
+    },
+    {
+      "product": "mustang_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "mustang_beta-user",
@@ -26991,7 +27215,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 5767818056
     },
@@ -31466,6 +31690,20 @@
     },
     {
       "product": "panther_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "panther_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/panther_beta-zp11.261120.006-factory-4dd55087.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3924604132
+    },
+    {
+      "product": "panther_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "panther_beta-user",
@@ -31516,7 +31754,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3913876107
     },
@@ -33916,6 +34154,20 @@
     },
     {
       "product": "rango_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "rango_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/rango_beta-zp11.261120.006-factory-4f9ce6c6.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 5657154205
+    },
+    {
+      "product": "rango_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "rango_beta-user",
@@ -33966,7 +34218,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 5727682451
     },
@@ -39918,6 +40170,20 @@
     },
     {
       "product": "shiba_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "shiba_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/shiba_beta-zp11.261120.006-factory-904e8e91.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4024599841
+    },
+    {
+      "product": "shiba_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "shiba_beta-user",
@@ -39968,7 +40234,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3998195776
     },
@@ -41591,6 +41857,20 @@
     },
     {
       "product": "stallion_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "stallion_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/stallion_beta-zp11.261120.006-factory-499acaf2.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4438665250
+    },
+    {
+      "product": "stallion_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "stallion_beta-user",
@@ -41641,7 +41921,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4434077091
     },
@@ -42783,6 +43063,20 @@
     },
     {
       "product": "tangorpro_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "tangorpro_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/tangorpro_beta-zp11.261120.006-factory-bea197ef.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3848982850
+    },
+    {
+      "product": "tangorpro_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "tangorpro_beta-user",
@@ -42833,7 +43127,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3860828337
     },
@@ -44617,6 +44911,20 @@
     },
     {
       "product": "tegu_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "tegu_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/tegu_beta-zp11.261120.006-factory-fecd7c6d.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4198811471
+    },
+    {
+      "product": "tegu_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "tegu_beta-user",
@@ -44667,7 +44975,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4151802248
     },
@@ -45926,6 +46234,20 @@
     },
     {
       "product": "tokay_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "tokay_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/tokay_beta-zp11.261120.006-factory-e85b94d6.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4287338084
+    },
+    {
+      "product": "tokay_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "tokay_beta-user",
@@ -45976,7 +46298,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4282556243
     },
@@ -47536,6 +47858,20 @@
     },
     {
       "product": "yogi_beta",
+      "buildId": "17159518",
+      "releaseName": "ZP11.261120.006",
+      "target": "yogi_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/CANARY/images/factory/yogi_beta-zp11.261120.006-factory-781c2b0c.zip",
+      "track": "Android Canary",
+      "trackVersion": "Canary 202612",
+      "trackId": "canary-202612",
+      "canary": true,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 8125333260
+    },
+    {
+      "product": "yogi_beta",
       "buildId": "17058340",
       "releaseName": "DP21.261120.006",
       "target": "yogi_beta-user",
@@ -47586,7 +47922,7 @@
       "trackVersion": "Canary 202611",
       "trackId": "canary-202611",
       "canary": true,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 8182046857
     },

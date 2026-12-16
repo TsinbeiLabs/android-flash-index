@@ -2,15 +2,16 @@
 
 Codenames: `bluejay`
 
-76 build(s). Newest first.
+77 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  | **yes** | `bluejay_beta` | 3.54 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261109.008.a1-factory-8385da0a.zip) |
+| 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `bluejay_beta` | 3.53 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/bluejay_beta-zp11.261120.006-factory-530e4111.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `bluejay_beta` | 3.54 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261109.008-factory-4bd2b6e5.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `bluejay` |  | [zip](https://dl.google.com/dl/android/aosp/bluejay-cp4a.261205.008.b2-factory-be7eb8ff.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `bluejay_beta` | 3.52 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261030.003-factory-2d4a9734.zip) |
-| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `bluejay_beta` | 3.51 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/bluejay_beta-zp11.261016.008-factory-047d574c.zip) |
+| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes |  | `bluejay_beta` | 3.51 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/bluejay_beta-zp11.261016.008-factory-047d574c.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `bluejay_beta` | 3.54 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261016.003-factory-2c56b47a.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `bluejay_beta` | 3.53 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp41.260831.019-factory-0e1e15c2.zip) |
 | 16594701 | `DP11.261002.005` | Android 17 QPR3 Beta 2 |  |  | `bluejay_beta` | 3.55 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261002.005-factory-0f666f71.zip) |

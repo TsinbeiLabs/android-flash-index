@@ -2,16 +2,17 @@
 
 Codenames: `cheetah`
 
-214 build(s). Newest first.
+215 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  | **yes** | `cheetah_beta` | 3.69 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261109.008.a1-factory-0ad9b14c.zip) |
+| 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `cheetah_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/cheetah_beta-zp11.261120.006-factory-68506acb.zip) |
 | 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `cheetah_beta` | 3.69 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/cheetah_beta-dp21.261120.006-factory-9fb2a325.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `cheetah_beta` | 3.69 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261109.008-factory-187bdb42.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `cheetah` |  | [zip](https://dl.google.com/dl/android/aosp/cheetah-cp4a.261205.008.b2-factory-862d8cbe.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `cheetah_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261030.003-factory-34120c1d.zip) |
-| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `cheetah_beta` | 3.66 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/cheetah_beta-zp11.261016.008-factory-0a9e3035.zip) |
+| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes |  | `cheetah_beta` | 3.66 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/cheetah_beta-zp11.261016.008-factory-0a9e3035.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `cheetah_beta` | 3.70 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261016.003-factory-939ae3f1.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `cheetah_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp41.260831.019-factory-939c8cbb.zip) |
 | 16594701 | `DP11.261002.005` | Android 17 QPR3 Beta 2 |  |  | `cheetah_beta` | 3.70 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261002.005-factory-a0f1077c.zip) |

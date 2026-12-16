@@ -2,16 +2,17 @@
 
 Codenames: `caiman`
 
-136 build(s). Newest first.
+137 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  | **yes** | `caiman_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261109.008.a1-factory-858935b8.zip) |
+| 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `caiman_beta` | 4.00 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/caiman_beta-zp11.261120.006-factory-3a08a74f.zip) |
 | 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `caiman_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/caiman_beta-dp21.261120.006-factory-49070af1.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `caiman_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261109.008-factory-c809c7d3.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `caiman` |  | [zip](https://dl.google.com/dl/android/aosp/caiman-cp4a.261205.008.b2-factory-851894ad.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `caiman_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261030.003-factory-d91011d6.zip) |
-| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `caiman_beta` | 3.99 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/caiman_beta-zp11.261016.008-factory-e5feae4a.zip) |
+| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes |  | `caiman_beta` | 3.99 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/caiman_beta-zp11.261016.008-factory-e5feae4a.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `caiman_beta` | 4.03 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261016.003-factory-20655b69.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `caiman_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp41.260831.019-factory-401128f0.zip) |
 | 16594701 | `DP11.261002.005` | Android 17 QPR3 Beta 2 |  |  | `caiman_beta` | 4.03 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261002.005-factory-5bdd2bd3.zip) |

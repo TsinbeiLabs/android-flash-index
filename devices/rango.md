@@ -2,16 +2,17 @@
 
 Codenames: `rango`
 
-85 build(s). Newest first.
+86 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  | **yes** | `rango_beta` | 11.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.008.a1-factory-8170f67f.zip) |
+| 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `rango_beta` | 5.27 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/rango_beta-zp11.261120.006-factory-4f9ce6c6.zip) |
 | 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `rango_beta` | 11.68 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261120.006-factory-bdc2a8b7.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `rango_beta` | 11.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.008-factory-b7e9d4b5.zip) |
 | 16940461 | `CP4A.261205.008.B3` |  |  |  | `rango` |  | [zip](https://dl.google.com/dl/android/aosp/rango-cp4a.261205.008.b3-factory-72696ce7.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `rango_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261030.003-factory-e941d485.zip) |
-| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes | **yes** | `rango_beta` | 5.33 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/rango_beta-zp11.261016.008-factory-b64fe9e8.zip) |
+| 16754936 | `ZP11.261016.008` | Android Canary 202611 | yes |  | `rango_beta` | 5.33 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/rango_beta-zp11.261016.008-factory-b64fe9e8.zip) |
 | 16708287 | `DP11.261016.003` | Android 17 QPR3 Beta 3 |  |  | `rango_beta` | 11.75 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261016.003-factory-1441b322.zip) |
 | 16596456 | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | **yes** | `rango_beta` | 10.61 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp41.260831.019-factory-9ac6bd09.zip) |
 | 16594701 | `DP11.261002.005` | Android 17 QPR3 Beta 2 |  |  | `rango_beta` | 10.63 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261002.005-factory-3fc29b0c.zip) |
