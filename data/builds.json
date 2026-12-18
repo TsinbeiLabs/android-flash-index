@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-17 12:37 UTC",
+  "generated": "2026-12-18 12:13 UTC",
   "source": "https://flash.android.com/",
   "api": "https://flashstation-pa.clients6.google.com/v1/builds",
   "counts": {
-    "builds": 4409,
+    "builds": 4433,
     "products": 83,
     "active": 153
   },
@@ -310,6 +310,9 @@
     "Android 18 Beta 1",
     "Android 18 Beta 1 ARM64 GSI",
     "Android 18 Beta 1 ARM64 GSI + GMS",
+    "Android 18 Beta 2",
+    "Android 18 Beta 2 ARM64 GSI",
+    "Android 18 Beta 2 ARM64 GSI + GMS",
     "Android Canary Canary 202506",
     "Android Canary Canary 202507",
     "Android Canary Canary 202508",
@@ -725,6 +728,20 @@
     },
     {
       "product": "akita_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "akita_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/akita_beta-dp21.261204.009-factory-05c99cb8.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3994924767
+    },
+    {
+      "product": "akita_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "akita_beta-user",
@@ -775,7 +792,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3995117439
     },
@@ -1996,6 +2013,18 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 3177323421
+    },
+    {
+      "product": "aosp_arm64",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "aosp_arm64-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/gsi/aosp_arm64-exp-DP21.261204.009-17239458-b2084319.zip",
+      "track": "Android 18 Beta 2",
+      "trackVersion": "ARM64 GSI",
+      "trackId": "daifuku-beta2-gsi",
+      "canary": false,
+      "active": false
     },
     {
       "product": "aosp_arm64",
@@ -4992,6 +5021,20 @@
     },
     {
       "product": "blazer_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "blazer_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/blazer_beta-dp21.261204.009-factory-ca7d1844.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 12538543872
+    },
+    {
+      "product": "blazer_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "blazer_beta-user",
@@ -5042,7 +5085,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 12576909551
     },
@@ -9194,6 +9237,20 @@
     },
     {
       "product": "caiman_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "caiman_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/caiman_beta-dp21.261204.009-factory-3f89fdd2.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4309753054
+    },
+    {
+      "product": "caiman_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "caiman_beta-user",
@@ -9244,7 +9301,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4310113197
     },
@@ -11098,6 +11155,20 @@
     },
     {
       "product": "cheetah_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "cheetah_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/cheetah_beta-dp21.261204.009-factory-ff88badd.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3944255491
+    },
+    {
+      "product": "cheetah_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "cheetah_beta-user",
@@ -11148,7 +11219,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3960316559
     },
@@ -13219,6 +13290,20 @@
     },
     {
       "product": "comet_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "comet_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/comet_beta-dp21.261204.009-factory-04d3dfa8.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4246835565
+    },
+    {
+      "product": "comet_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "comet_beta-user",
@@ -13269,7 +13354,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4233736886
     },
@@ -15459,6 +15544,20 @@
     },
     {
       "product": "cubs_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "cubs_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/cubs_beta-dp21.261204.009-factory-7cc0411d.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 15357147794
+    },
+    {
+      "product": "cubs_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "cubs_beta-user",
@@ -15509,7 +15608,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 15413010396
     },
@@ -16334,6 +16433,20 @@
     },
     {
       "product": "felix_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "felix_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/felix_beta-dp21.261204.009-factory-0e089997.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4017629179
+    },
+    {
+      "product": "felix_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "felix_beta-user",
@@ -16384,7 +16497,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4033493039
     },
@@ -18861,6 +18974,20 @@
     },
     {
       "product": "frankel_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "frankel_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/frankel_beta-dp21.261204.009-factory-71145bc6.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 12549186048
+    },
+    {
+      "product": "frankel_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "frankel_beta-user",
@@ -18911,7 +19038,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 12589316793
     },
@@ -19729,6 +19856,20 @@
     },
     {
       "product": "grizzly_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "grizzly_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/grizzly_beta-dp21.261204.009-factory-6a174d0b.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 15319391001
+    },
+    {
+      "product": "grizzly_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "grizzly_beta-user",
@@ -19779,7 +19920,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 15373775761
     },
@@ -19950,6 +20091,18 @@
       "active": false,
       "httpStatus": 200,
       "sizeBytes": 15510913759
+    },
+    {
+      "product": "gsi_gms_arm64",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "gsi_gms_arm64-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/gsi/gsi_gms_arm64-exp-DP21.261204.009-17239458-d83220d6.zip",
+      "track": "Android 18 Beta 2",
+      "trackVersion": "ARM64 GSI + GMS",
+      "trackId": "daifuku-beta2-gsi-gms",
+      "canary": false,
+      "active": false
     },
     {
       "product": "gsi_gms_arm64",
@@ -21494,6 +21647,20 @@
     },
     {
       "product": "husky_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "husky_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/husky_beta-dp21.261204.009-factory-a99cac67.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4047380407
+    },
+    {
+      "product": "husky_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "husky_beta-user",
@@ -21544,7 +21711,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4047730079
     },
@@ -23088,6 +23255,20 @@
     },
     {
       "product": "kodiak_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "kodiak_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/kodiak_beta-dp21.261204.009-factory-356b0185.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 15321336546
+    },
+    {
+      "product": "kodiak_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "kodiak_beta-user",
@@ -23138,7 +23319,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 15375741785
     },
@@ -23706,6 +23887,20 @@
     },
     {
       "product": "komodo_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "komodo_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/komodo_beta-dp21.261204.009-factory-f68127be.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4314146597
+    },
+    {
+      "product": "komodo_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "komodo_beta-user",
@@ -23756,7 +23951,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4314481644
     },
@@ -25344,6 +25539,20 @@
     },
     {
       "product": "lynx_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "lynx_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/lynx_beta-dp21.261204.009-factory-42a2b94b.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3911503312
+    },
+    {
+      "product": "lynx_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "lynx_beta-user",
@@ -25394,7 +25603,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3927496949
     },
@@ -27360,6 +27569,20 @@
     },
     {
       "product": "mustang_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "mustang_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/mustang_beta-dp21.261204.009-factory-8324d38f.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 12542223686
+    },
+    {
+      "product": "mustang_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "mustang_beta-user",
@@ -27410,7 +27633,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 12580582297
     },
@@ -31913,6 +32136,20 @@
     },
     {
       "product": "panther_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "panther_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/panther_beta-dp21.261204.009-factory-e445abdd.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3924204250
+    },
+    {
+      "product": "panther_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "panther_beta-user",
@@ -31963,7 +32200,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3940230265
     },
@@ -34391,6 +34628,20 @@
     },
     {
       "product": "rango_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "rango_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261204.009-factory-6f7c8d9d.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 12513267440
+    },
+    {
+      "product": "rango_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "rango_beta-user",
@@ -34441,7 +34692,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 12538760756
     },
@@ -40421,6 +40672,20 @@
     },
     {
       "product": "shiba_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "shiba_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/shiba_beta-dp21.261204.009-factory-a59c7b2d.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4039115058
+    },
+    {
+      "product": "shiba_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "shiba_beta-user",
@@ -40471,7 +40736,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4039285545
     },
@@ -42122,6 +42387,20 @@
     },
     {
       "product": "stallion_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "stallion_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/stallion_beta-dp21.261204.009-factory-f18e1c15.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4456813515
+    },
+    {
+      "product": "stallion_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "stallion_beta-user",
@@ -42172,7 +42451,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4458906057
     },
@@ -43342,6 +43621,20 @@
     },
     {
       "product": "tangorpro_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "tangorpro_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/tangorpro_beta-dp21.261204.009-factory-09359f75.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 3848138388
+    },
+    {
+      "product": "tangorpro_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "tangorpro_beta-user",
@@ -43392,7 +43685,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 3864530548
     },
@@ -45204,6 +45497,20 @@
     },
     {
       "product": "tegu_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "tegu_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/tegu_beta-dp21.261204.009-factory-d862d06d.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4216544154
+    },
+    {
+      "product": "tegu_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "tegu_beta-user",
@@ -45254,7 +45561,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4218789940
     },
@@ -46541,6 +46848,20 @@
     },
     {
       "product": "tokay_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "tokay_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/tokay_beta-dp21.261204.009-factory-179f7737.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 4306905658
+    },
+    {
+      "product": "tokay_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "tokay_beta-user",
@@ -46591,7 +46912,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 4307275631
     },
@@ -48179,6 +48500,20 @@
     },
     {
       "product": "yogi_beta",
+      "buildId": "17239458",
+      "releaseName": "DP21.261204.009",
+      "target": "yogi_beta-user",
+      "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/yogi_beta-dp21.261204.009-factory-f69fed43.zip",
+      "track": "Android 18",
+      "trackVersion": "Beta 2",
+      "trackId": "daifuku-beta2",
+      "canary": false,
+      "active": true,
+      "httpStatus": 200,
+      "sizeBytes": 15219325296
+    },
+    {
+      "product": "yogi_beta",
       "buildId": "17195202",
       "releaseName": "DP11.261109.014",
       "target": "yogi_beta-user",
@@ -48229,7 +48564,7 @@
       "trackVersion": "Beta 1",
       "trackId": "daifuku-beta1",
       "canary": false,
-      "active": true,
+      "active": false,
       "httpStatus": 200,
       "sizeBytes": 15261635244
     },

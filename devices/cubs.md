@@ -2,14 +2,15 @@
 
 Codenames: `cubs`, `bourbon`, `bourbon_dev`
 
-26 build(s). Newest first.
+27 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17239458 | `DP21.261204.009` | Android 18 Beta 2 |  | **yes** | `cubs_beta` | 14.30 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/cubs_beta-dp21.261204.009-factory-7cc0411d.zip) |
 | 17195202 | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | **yes** | `cubs_beta` | 14.35 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261109.014-factory-09a7e611.zip) |
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  |  | `cubs_beta` | 14.36 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261109.008.a1-factory-bfdf3a50.zip) |
 | 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `cubs_beta` | 7.71 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/cubs_beta-zp11.261120.006-factory-b8bc53f2.zip) |
-| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `cubs_beta` | 14.35 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/cubs_beta-dp21.261120.006-factory-68ea7ba2.zip) |
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  |  | `cubs_beta` | 14.35 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/cubs_beta-dp21.261120.006-factory-68ea7ba2.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `cubs_beta` | 14.36 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261109.008-factory-d20bc96b.zip) |
 | 16938170 | `CP4A.261205.008.A2` |  |  |  | `cubs` |  | [zip](https://dl.google.com/dl/android/aosp/cubs-cp4a.261205.008.a2-factory-bfdcd586.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `cubs` |  | [zip](https://dl.google.com/dl/android/aosp/cubs-cp4a.261205.008.b2-factory-3d9b83d6.zip) |

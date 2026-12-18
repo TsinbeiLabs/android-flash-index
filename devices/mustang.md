@@ -2,14 +2,15 @@
 
 Codenames: `mustang`, `mustang_2`
 
-94 build(s). Newest first.
+95 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17239458 | `DP21.261204.009` | Android 18 Beta 2 |  | **yes** | `mustang_beta` | 11.68 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/mustang_beta-dp21.261204.009-factory-8324d38f.zip) |
 | 17195202 | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | **yes** | `mustang_beta` | 11.70 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.014-factory-d6e445fb.zip) |
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  |  | `mustang_beta` | 11.71 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.008.a1-factory-7f5de01a.zip) |
 | 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `mustang_beta` | 5.29 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/mustang_beta-zp11.261120.006-factory-4c3750eb.zip) |
-| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `mustang_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/mustang_beta-dp21.261120.006-factory-153e4e6f.zip) |
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  |  | `mustang_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/mustang_beta-dp21.261120.006-factory-153e4e6f.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `mustang_beta` | 11.71 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.008-factory-a13fd0d2.zip) |
 | 16940461 | `CP4A.261205.008.B3` |  |  |  | `mustang` |  | [zip](https://dl.google.com/dl/android/aosp/mustang-cp4a.261205.008.b3-factory-256b98d7.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `mustang_beta` | 11.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261030.003-factory-734d8bfd.zip) |

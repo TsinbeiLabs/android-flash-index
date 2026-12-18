@@ -2,14 +2,15 @@
 
 Codenames: `frankel`
 
-94 build(s). Newest first.
+95 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17239458 | `DP21.261204.009` | Android 18 Beta 2 |  | **yes** | `frankel_beta` | 11.69 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/frankel_beta-dp21.261204.009-factory-71145bc6.zip) |
 | 17195202 | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | **yes** | `frankel_beta` | 11.70 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.014-factory-02ae83d4.zip) |
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  |  | `frankel_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.008.a1-factory-80c5d3cf.zip) |
 | 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `frankel_beta` | 5.30 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/frankel_beta-zp11.261120.006-factory-265c71fb.zip) |
-| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `frankel_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/frankel_beta-dp21.261120.006-factory-ef4746d4.zip) |
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  |  | `frankel_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/frankel_beta-dp21.261120.006-factory-ef4746d4.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `frankel_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.008-factory-6346934b.zip) |
 | 16940461 | `CP4A.261205.008.B3` |  |  |  | `frankel` |  | [zip](https://dl.google.com/dl/android/aosp/frankel-cp4a.261205.008.b3-factory-0705902e.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `frankel_beta` | 11.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261030.003-factory-e8266844.zip) |

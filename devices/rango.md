@@ -2,14 +2,15 @@
 
 Codenames: `rango`
 
-87 build(s). Newest first.
+88 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17239458 | `DP21.261204.009` | Android 18 Beta 2 |  | **yes** | `rango_beta` | 11.65 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261204.009-factory-6f7c8d9d.zip) |
 | 17195202 | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | **yes** | `rango_beta` | 11.66 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.014-factory-e298a88d.zip) |
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  |  | `rango_beta` | 11.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.008.a1-factory-8170f67f.zip) |
 | 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `rango_beta` | 5.27 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/rango_beta-zp11.261120.006-factory-4f9ce6c6.zip) |
-| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `rango_beta` | 11.68 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261120.006-factory-bdc2a8b7.zip) |
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  |  | `rango_beta` | 11.68 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261120.006-factory-bdc2a8b7.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `rango_beta` | 11.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.008-factory-b7e9d4b5.zip) |
 | 16940461 | `CP4A.261205.008.B3` |  |  |  | `rango` |  | [zip](https://dl.google.com/dl/android/aosp/rango-cp4a.261205.008.b3-factory-72696ce7.zip) |
 | 16847878 | `DP11.261030.003` | Android 17 QPR3 Beta 4 |  |  | `rango_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261030.003-factory-e941d485.zip) |

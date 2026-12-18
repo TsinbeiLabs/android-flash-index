@@ -2,14 +2,15 @@
 
 Codenames: `grizzly`, `gesha`, `gesha_dev`
 
-26 build(s). Newest first.
+27 build(s). Newest first.
 
 | Build | Release | Track | Canary | Active | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| 17239458 | `DP21.261204.009` | Android 18 Beta 2 |  | **yes** | `grizzly_beta` | 14.27 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/grizzly_beta-dp21.261204.009-factory-6a174d0b.zip) |
 | 17195202 | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | **yes** | `grizzly_beta` | 14.31 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261109.014-factory-e2cd2e1f.zip) |
 | 17161117 | `DP11.261109.008.A1` | Android 17 QPR3 Beta 5.1 |  |  | `grizzly_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261109.008.a1-factory-c0488dbc.zip) |
 | 17159518 | `ZP11.261120.006` | Android Canary 202612 | yes | **yes** | `grizzly_beta` | 7.67 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/grizzly_beta-zp11.261120.006-factory-dbace35b.zip) |
-| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  | **yes** | `grizzly_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/grizzly_beta-dp21.261120.006-factory-91b589a8.zip) |
+| 17058340 | `DP21.261120.006` | Android 18 Beta 1 |  |  | `grizzly_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/grizzly_beta-dp21.261120.006-factory-91b589a8.zip) |
 | 17035420 | `DP11.261109.008` | Android 17 QPR3 Beta 5 |  |  | `grizzly_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261109.008-factory-5cafa47b.zip) |
 | 16938170 | `CP4A.261205.008.A2` |  |  |  | `grizzly` |  | [zip](https://dl.google.com/dl/android/aosp/grizzly-cp4a.261205.008.a2-factory-054cebb5.zip) |
 | 16937301 | `CP4A.261205.008.B2` |  |  |  | `grizzly` |  | [zip](https://dl.google.com/dl/android/aosp/grizzly-cp4a.261205.008.b2-factory-9702efe9.zip) |

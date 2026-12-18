@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-17 12:37 UTC",
+  "generated": "2026-12-18 12:13 UTC",
   "latest": {
     "akita": {
       "latestBeta": {
         "product": "akita_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "akita_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261109.014-factory-1eb3084c.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/akita_beta-dp21.261204.009-factory-05c99cb8.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 3995032878
+        "sizeBytes": 3994924767
       },
       "latestCanary": {
         "product": "akita_beta",
@@ -34,17 +34,17 @@
     "blazer": {
       "latestBeta": {
         "product": "blazer_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "blazer_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-dp11.261109.014-factory-3fbf5867.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/blazer_beta-dp21.261204.009-factory-ca7d1844.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 12556307413
+        "sizeBytes": 12538543872
       },
       "latestCanary": {
         "product": "blazer_beta",
@@ -94,17 +94,17 @@
     "caiman": {
       "latestBeta": {
         "product": "caiman_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "caiman_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261109.014-factory-defce0a9.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/caiman_beta-dp21.261204.009-factory-3f89fdd2.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 4309714659
+        "sizeBytes": 4309753054
       },
       "latestCanary": {
         "product": "caiman_beta",
@@ -124,17 +124,17 @@
     "cheetah": {
       "latestBeta": {
         "product": "cheetah_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "cheetah_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261109.014-factory-90043436.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/cheetah_beta-dp21.261204.009-factory-ff88badd.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 3957924825
+        "sizeBytes": 3944255491
       },
       "latestCanary": {
         "product": "cheetah_beta",
@@ -154,17 +154,17 @@
     "comet": {
       "latestBeta": {
         "product": "comet_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "comet_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261109.014-factory-44e13490.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/comet_beta-dp21.261204.009-factory-04d3dfa8.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 4234346950
+        "sizeBytes": 4246835565
       },
       "latestCanary": {
         "product": "comet_beta",
@@ -184,17 +184,17 @@
     "cubs": {
       "latestBeta": {
         "product": "cubs_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "cubs_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261109.014-factory-09a7e611.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/cubs_beta-dp21.261204.009-factory-7cc0411d.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 15402927898
+        "sizeBytes": 15357147794
       },
       "latestCanary": {
         "product": "cubs_beta",
@@ -214,17 +214,17 @@
     "felix": {
       "latestBeta": {
         "product": "felix_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "felix_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261109.014-factory-5eef1854.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/felix_beta-dp21.261204.009-factory-0e089997.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 4031381632
+        "sizeBytes": 4017629179
       },
       "latestCanary": {
         "product": "felix_beta",
@@ -244,17 +244,17 @@
     "frankel": {
       "latestBeta": {
         "product": "frankel_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "frankel_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.014-factory-02ae83d4.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/frankel_beta-dp21.261204.009-factory-71145bc6.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 12566925076
+        "sizeBytes": 12549186048
       },
       "latestCanary": {
         "product": "frankel_beta",
@@ -274,17 +274,17 @@
     "grizzly": {
       "latestBeta": {
         "product": "grizzly_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "grizzly_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261109.014-factory-e2cd2e1f.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/grizzly_beta-dp21.261204.009-factory-6a174d0b.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 15365503707
+        "sizeBytes": 15319391001
       },
       "latestCanary": {
         "product": "grizzly_beta",
@@ -304,17 +304,17 @@
     "husky": {
       "latestBeta": {
         "product": "husky_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "husky_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-dp11.261109.014-factory-25ec8659.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/husky_beta-dp21.261204.009-factory-a99cac67.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 4047429492
+        "sizeBytes": 4047380407
       },
       "latestCanary": {
         "product": "husky_beta",
@@ -334,17 +334,17 @@
     "kodiak": {
       "latestBeta": {
         "product": "kodiak_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "kodiak_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261109.014-factory-dcd09687.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/kodiak_beta-dp21.261204.009-factory-356b0185.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 15367355038
+        "sizeBytes": 15321336546
       },
       "latestCanary": {
         "product": "kodiak_beta",
@@ -364,17 +364,17 @@
     "komodo": {
       "latestBeta": {
         "product": "komodo_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "komodo_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-dp11.261109.014-factory-77fa1e57.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/komodo_beta-dp21.261204.009-factory-f68127be.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 4313918668
+        "sizeBytes": 4314146597
       },
       "latestCanary": {
         "product": "komodo_beta",
@@ -394,17 +394,17 @@
     "lynx": {
       "latestBeta": {
         "product": "lynx_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "lynx_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261109.014-factory-562a431f.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/lynx_beta-dp21.261204.009-factory-42a2b94b.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 3925247361
+        "sizeBytes": 3911503312
       },
       "latestCanary": {
         "product": "lynx_beta",
@@ -424,17 +424,17 @@
     "mustang": {
       "latestBeta": {
         "product": "mustang_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "mustang_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.014-factory-d6e445fb.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/mustang_beta-dp21.261204.009-factory-8324d38f.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 12560080077
+        "sizeBytes": 12542223686
       },
       "latestCanary": {
         "product": "mustang_beta",
@@ -470,17 +470,17 @@
     "panther": {
       "latestBeta": {
         "product": "panther_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "panther_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261109.014-factory-233033b3.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/panther_beta-dp21.261204.009-factory-e445abdd.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 3937855141
+        "sizeBytes": 3924204250
       },
       "latestCanary": {
         "product": "panther_beta",
@@ -500,17 +500,17 @@
     "rango": {
       "latestBeta": {
         "product": "rango_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "rango_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.014-factory-e298a88d.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261204.009-factory-6f7c8d9d.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 12520129309
+        "sizeBytes": 12513267440
       },
       "latestCanary": {
         "product": "rango_beta",
@@ -546,17 +546,17 @@
     "shiba": {
       "latestBeta": {
         "product": "shiba_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "shiba_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261109.014-factory-1284f7e6.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/shiba_beta-dp21.261204.009-factory-a59c7b2d.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 4039019568
+        "sizeBytes": 4039115058
       },
       "latestCanary": {
         "product": "shiba_beta",
@@ -576,17 +576,17 @@
     "stallion": {
       "latestBeta": {
         "product": "stallion_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "stallion_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261109.014-factory-e095746c.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/stallion_beta-dp21.261204.009-factory-f18e1c15.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 4457705765
+        "sizeBytes": 4456813515
       },
       "latestCanary": {
         "product": "stallion_beta",
@@ -606,17 +606,17 @@
     "tangorpro": {
       "latestBeta": {
         "product": "tangorpro_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "tangorpro_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261109.014-factory-dae5c3da.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/tangorpro_beta-dp21.261204.009-factory-09359f75.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 3863083918
+        "sizeBytes": 3848138388
       },
       "latestCanary": {
         "product": "tangorpro_beta",
@@ -636,17 +636,17 @@
     "tegu": {
       "latestBeta": {
         "product": "tegu_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "tegu_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-dp11.261109.014-factory-65b78649.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/tegu_beta-dp21.261204.009-factory-d862d06d.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 4216795889
+        "sizeBytes": 4216544154
       },
       "latestCanary": {
         "product": "tegu_beta",
@@ -666,17 +666,17 @@
     "tokay": {
       "latestBeta": {
         "product": "tokay_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "tokay_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-dp11.261109.014-factory-e248e512.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/tokay_beta-dp21.261204.009-factory-179f7737.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 4306762753
+        "sizeBytes": 4306905658
       },
       "latestCanary": {
         "product": "tokay_beta",
@@ -696,17 +696,17 @@
     "yogi": {
       "latestBeta": {
         "product": "yogi_beta",
-        "buildId": "17195202",
-        "releaseName": "DP11.261109.014",
+        "buildId": "17239458",
+        "releaseName": "DP21.261204.009",
         "target": "yogi_beta-user",
-        "factoryImageUrl": "https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261109.014-factory-fde58948.zip",
-        "track": "Android 17 QPR3",
-        "trackVersion": "Beta 6",
-        "trackId": "cinnamonbun-qpr3-beta6",
+        "factoryImageUrl": "https://dl.google.com/developers/android/daifuku/images/factory/yogi_beta-dp21.261204.009-factory-f69fed43.zip",
+        "track": "Android 18",
+        "trackVersion": "Beta 2",
+        "trackId": "daifuku-beta2",
         "canary": false,
         "active": true,
         "httpStatus": 200,
-        "sizeBytes": 15253068031
+        "sizeBytes": 15219325296
       },
       "latestCanary": {
         "product": "yogi_beta",

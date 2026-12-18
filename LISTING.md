@@ -1,16 +1,16 @@
 # Android image index
 
-Generated 2026-12-17 12:37 UTC from [flash.android.com](https://flash.android.com/).
+Generated 2026-12-18 12:13 UTC from [flash.android.com](https://flash.android.com/).
 
-**4409** builds across **83** products, **46** devices with images.
+**4433** builds across **83** products, **46** devices with images.
 
 ## Active builds
 
 | Device | Release | Track | Canary | Build | Product | Size | Factory image |
 |---|---|---|---|---|---|---|---|
+| [Pixel 8a (akita)](devices/akita.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `akita_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/akita_beta-dp21.261204.009-factory-05c99cb8.zip) |
 | [Pixel 8a (akita)](devices/akita.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `akita_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261109.014-factory-1eb3084c.zip) |
 | [Pixel 8a (akita)](devices/akita.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `akita_beta` | 3.70 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/akita_beta-zp11.261120.006-factory-0d9bfd86.zip) |
-| [Pixel 8a (akita)](devices/akita.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `akita_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/akita_beta-dp21.261120.006-factory-48d4dbee.zip) |
 | [Pixel 8a (akita)](devices/akita.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `akita_beta` | 3.71 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp41.260831.019-factory-df9d80cf.zip) |
 | [Pixel 8a (akita)](devices/akita.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `akita_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260623.012-factory-3fcb27e2.zip) |
 | [Pixel 8a (akita)](devices/akita.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `akita_beta` | 3.70 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp21.260330.011-factory-21201135.zip) |
@@ -18,23 +18,23 @@ Generated 2026-12-17 12:37 UTC from [flash.android.com](https://flash.android.co
 | [Pixel Watch 2 - LTE (eos)](devices/eos.md) | _none_ | | | | | | |
 | [Pixel Watch 2 - Bluetooth/Wi-Fi (aurora)](devices/aurora.md) | _none_ | | | | | | |
 | [Pixel 5a with 5G (barbet)](devices/barbet.md) | _none_ | | | | | | |
+| [Pixel 10 Pro (blazer)](devices/blazer.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `blazer_beta` | 11.68 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/blazer_beta-dp21.261204.009-factory-ca7d1844.zip) |
 | [Pixel 10 Pro (blazer)](devices/blazer.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `blazer_beta` | 11.69 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-dp11.261109.014-factory-3fbf5867.zip) |
 | [Pixel 10 Pro (blazer)](devices/blazer.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `blazer_beta` | 5.29 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/blazer_beta-zp11.261120.006-factory-6551cdc0.zip) |
-| [Pixel 10 Pro (blazer)](devices/blazer.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `blazer_beta` | 11.71 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/blazer_beta-dp21.261120.006-factory-9e1a678c.zip) |
 | [Pixel 10 Pro (blazer)](devices/blazer.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `blazer_beta` | 10.65 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp41.260831.019-factory-80396908.zip) |
 | [Pixel 10 Pro (blazer)](devices/blazer.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `blazer_beta` | 10.55 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260623.012-factory-fee6c2fd.zip) |
 | [Pixel 10 Pro (blazer)](devices/blazer.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `blazer_beta` | 9.62 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp21.260330.011-factory-f56eef17.zip) |
 | [Pixel 10 Pro (blazer)](devices/blazer.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `blazer_beta` | 9.32 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/blazer_beta-cp11.251209.009.a1-factory-c922c027.zip) |
+| [Pixel 10 (frankel)](devices/frankel.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `frankel_beta` | 11.69 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/frankel_beta-dp21.261204.009-factory-71145bc6.zip) |
 | [Pixel 10 (frankel)](devices/frankel.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `frankel_beta` | 11.70 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261109.014-factory-02ae83d4.zip) |
 | [Pixel 10 (frankel)](devices/frankel.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `frankel_beta` | 5.30 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/frankel_beta-zp11.261120.006-factory-265c71fb.zip) |
-| [Pixel 10 (frankel)](devices/frankel.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `frankel_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/frankel_beta-dp21.261120.006-factory-ef4746d4.zip) |
 | [Pixel 10 (frankel)](devices/frankel.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `frankel_beta` | 10.66 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp41.260831.019-factory-170a17e5.zip) |
 | [Pixel 10 (frankel)](devices/frankel.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `frankel_beta` | 10.57 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260623.012-factory-cbfd0e77.zip) |
 | [Pixel 10 (frankel)](devices/frankel.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `frankel_beta` | 9.63 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp21.260330.011-factory-ce3f1015.zip) |
 | [Pixel 10 (frankel)](devices/frankel.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `frankel_beta` | 9.33 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/frankel_beta-cp11.251209.009.a1-factory-3dcd9752.zip) |
+| [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `mustang_beta` | 11.68 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/mustang_beta-dp21.261204.009-factory-8324d38f.zip) |
 | [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `mustang_beta` | 11.70 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261109.014-factory-d6e445fb.zip) |
 | [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `mustang_beta` | 5.29 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/mustang_beta-zp11.261120.006-factory-4c3750eb.zip) |
-| [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `mustang_beta` | 11.72 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/mustang_beta-dp21.261120.006-factory-153e4e6f.zip) |
 | [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `mustang_beta` | 10.65 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp41.260831.019-factory-cd8c4c81.zip) |
 | [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `mustang_beta` | 10.56 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260623.012-factory-921f59c9.zip) |
 | [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `mustang_beta` | 9.62 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp21.260330.011-factory-01cd72fc.zip) |
@@ -50,91 +50,91 @@ Generated 2026-12-17 12:37 UTC from [flash.android.com](https://flash.android.co
 | [Pixel 3a XL (bonito)](devices/bonito.md) | _none_ | | | | | | |
 | [Pixel 3a (sargo)](devices/sargo.md) | _none_ | | | | | | |
 | [Pixel 4a (5G) (bramble)](devices/bramble.md) | _none_ | | | | | | |
+| [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `komodo_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/komodo_beta-dp21.261204.009-factory-f68127be.zip) |
 | [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `komodo_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-dp11.261109.014-factory-77fa1e57.zip) |
 | [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `komodo_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/komodo_beta-zp11.261120.006-factory-565fb284.zip) |
-| [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `komodo_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/komodo_beta-dp21.261120.006-factory-4b66e84b.zip) |
 | [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `komodo_beta` | 4.03 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp41.260831.019-factory-62834d7b.zip) |
 | [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `komodo_beta` | 3.99 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260623.012-factory-8042999e.zip) |
 | [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `komodo_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp21.260330.011-factory-f0270866.zip) |
 | [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `komodo_beta` | 3.79 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/komodo_beta-cp11.251209.009.a1-factory-807e325a.zip) |
+| [Pixel 9 Pro (caiman)](devices/caiman.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `caiman_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/caiman_beta-dp21.261204.009-factory-3f89fdd2.zip) |
 | [Pixel 9 Pro (caiman)](devices/caiman.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `caiman_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261109.014-factory-defce0a9.zip) |
 | [Pixel 9 Pro (caiman)](devices/caiman.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `caiman_beta` | 4.00 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/caiman_beta-zp11.261120.006-factory-3a08a74f.zip) |
-| [Pixel 9 Pro (caiman)](devices/caiman.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `caiman_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/caiman_beta-dp21.261120.006-factory-49070af1.zip) |
 | [Pixel 9 Pro (caiman)](devices/caiman.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `caiman_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp41.260831.019-factory-401128f0.zip) |
 | [Pixel 9 Pro (caiman)](devices/caiman.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `caiman_beta` | 3.99 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260623.012-factory-209a52b6.zip) |
 | [Pixel 9 Pro (caiman)](devices/caiman.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `caiman_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp21.260330.011-factory-6e1d46e1.zip) |
 | [Pixel 9 Pro (caiman)](devices/caiman.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `caiman_beta` | 3.78 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/caiman_beta-cp11.251209.009.a1-factory-a6cfbcd5.zip) |
+| [Pixel 9 (tokay)](devices/tokay.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `tokay_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/tokay_beta-dp21.261204.009-factory-179f7737.zip) |
 | [Pixel 9 (tokay)](devices/tokay.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `tokay_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-dp11.261109.014-factory-e248e512.zip) |
 | [Pixel 9 (tokay)](devices/tokay.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `tokay_beta` | 3.99 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/tokay_beta-zp11.261120.006-factory-e85b94d6.zip) |
-| [Pixel 9 (tokay)](devices/tokay.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `tokay_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/tokay_beta-dp21.261120.006-factory-96025d2e.zip) |
 | [Pixel 9 (tokay)](devices/tokay.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `tokay_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp41.260831.019-factory-26bc4018.zip) |
 | [Pixel 9 (tokay)](devices/tokay.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `tokay_beta` | 3.98 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260623.012-factory-b6e5f071.zip) |
 | [Pixel 9 (tokay)](devices/tokay.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `tokay_beta` | 4.01 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp21.260330.011-factory-b89b28fe.zip) |
 | [Pixel 9 (tokay)](devices/tokay.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `tokay_beta` | 3.78 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/tokay_beta-cp11.251209.009.a1-factory-9236059e.zip) |
+| [Pixel 7 (panther)](devices/panther.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `panther_beta` | 3.65 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/panther_beta-dp21.261204.009-factory-e445abdd.zip) |
 | [Pixel 7 (panther)](devices/panther.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `panther_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261109.014-factory-233033b3.zip) |
 | [Pixel 7 (panther)](devices/panther.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `panther_beta` | 3.66 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/panther_beta-zp11.261120.006-factory-4dd55087.zip) |
-| [Pixel 7 (panther)](devices/panther.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `panther_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/panther_beta-dp21.261120.006-factory-eb8b517a.zip) |
 | [Pixel 7 (panther)](devices/panther.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `panther_beta` | 3.65 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp41.260831.019-factory-8a20548a.zip) |
 | [Pixel 7 (panther)](devices/panther.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `panther_beta` | 3.61 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260623.012-factory-09adcc9f.zip) |
 | [Pixel 7 (panther)](devices/panther.md) | `CP21.260330.011.A1` | Android 17 Beta 4.1 |  | 15501256 | `panther_beta` | 3.63 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp21.260330.011.a1-factory-83dcb98f.zip) |
 | [Pixel 7 (panther)](devices/panther.md) | `CP11.251209.009` | Android 16 QPR3 Beta 2.1 |  | 14837756 | `panther_beta` | 3.42 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/panther_beta-cp11.251209.009-factory-da84a2cc.zip) |
+| [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `cheetah_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/cheetah_beta-dp21.261204.009-factory-ff88badd.zip) |
 | [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `cheetah_beta` | 3.69 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261109.014-factory-90043436.zip) |
 | [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `cheetah_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/cheetah_beta-zp11.261120.006-factory-68506acb.zip) |
-| [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `cheetah_beta` | 3.69 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/cheetah_beta-dp21.261120.006-factory-9fb2a325.zip) |
 | [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `cheetah_beta` | 3.67 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp41.260831.019-factory-939c8cbb.zip) |
 | [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `cheetah_beta` | 3.62 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260623.012-factory-595b606d.zip) |
 | [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `CP21.260330.011.A1` | Android 17 Beta 4.1 |  | 15501256 | `cheetah_beta` | 3.65 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp21.260330.011.a1-factory-1255a7ae.zip) |
 | [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `CP11.251209.009` | Android 16 QPR3 Beta 2.1 |  | 14837756 | `cheetah_beta` | 3.44 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/cheetah_beta-cp11.251209.009-factory-e8a29fce.zip) |
+| [Pixel 9 Pro Fold (comet)](devices/comet.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `comet_beta` | 3.96 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/comet_beta-dp21.261204.009-factory-04d3dfa8.zip) |
 | [Pixel 9 Pro Fold (comet)](devices/comet.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `comet_beta` | 3.94 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261109.014-factory-44e13490.zip) |
 | [Pixel 9 Pro Fold (comet)](devices/comet.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `comet_beta` | 4.02 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/comet_beta-zp11.261120.006-factory-9d902b01.zip) |
-| [Pixel 9 Pro Fold (comet)](devices/comet.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `comet_beta` | 3.94 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/comet_beta-dp21.261120.006-factory-892b1f01.zip) |
 | [Pixel 9 Pro Fold (comet)](devices/comet.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `comet_beta` | 3.94 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp41.260831.019-factory-abb04b45.zip) |
 | [Pixel 9 Pro Fold (comet)](devices/comet.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `comet_beta` | 3.91 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260623.012-factory-c0b71bbb.zip) |
 | [Pixel 9 Pro Fold (comet)](devices/comet.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `comet_beta` | 3.93 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp21.260330.011-factory-3b2a304b.zip) |
 | [Pixel 9 Pro Fold (comet)](devices/comet.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `comet_beta` | 3.70 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/comet_beta-cp11.251209.009.a1-factory-f43be024.zip) |
 | [Pixel 4 (flame)](devices/flame.md) | _none_ | | | | | | |
 | [Pixel 4 XL (coral)](devices/coral.md) | _none_ | | | | | | |
+| [Pixel 11 Pro XL](devices/kodiak.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `kodiak_beta` | 14.27 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/kodiak_beta-dp21.261204.009-factory-356b0185.zip) |
 | [Pixel 11 Pro XL](devices/kodiak.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `kodiak_beta` | 14.31 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261109.014-factory-dcd09687.zip) |
 | [Pixel 11 Pro XL](devices/kodiak.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `kodiak_beta` | 7.67 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/kodiak_beta-zp11.261120.006-factory-e56338cc.zip) |
-| [Pixel 11 Pro XL](devices/kodiak.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `kodiak_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/kodiak_beta-dp21.261120.006-factory-0b25b0fe.zip) |
 | [Pixel 11 Pro XL](devices/kodiak.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `kodiak_beta` | 14.41 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-cp41.260831.019-factory-c4786468.zip) |
+| [Pixel 11 Pro](devices/grizzly.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `grizzly_beta` | 14.27 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/grizzly_beta-dp21.261204.009-factory-6a174d0b.zip) |
 | [Pixel 11 Pro](devices/grizzly.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `grizzly_beta` | 14.31 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261109.014-factory-e2cd2e1f.zip) |
 | [Pixel 11 Pro](devices/grizzly.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `grizzly_beta` | 7.67 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/grizzly_beta-zp11.261120.006-factory-dbace35b.zip) |
-| [Pixel 11 Pro](devices/grizzly.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `grizzly_beta` | 14.32 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/grizzly_beta-dp21.261120.006-factory-91b589a8.zip) |
 | [Pixel 11 Pro](devices/grizzly.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `grizzly_beta` | 14.40 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-cp41.260831.019-factory-1fc920fc.zip) |
+| [Pixel 11](devices/cubs.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `cubs_beta` | 14.30 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/cubs_beta-dp21.261204.009-factory-7cc0411d.zip) |
 | [Pixel 11](devices/cubs.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `cubs_beta` | 14.35 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261109.014-factory-09a7e611.zip) |
 | [Pixel 11](devices/cubs.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `cubs_beta` | 7.71 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/cubs_beta-zp11.261120.006-factory-b8bc53f2.zip) |
-| [Pixel 11](devices/cubs.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `cubs_beta` | 14.35 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/cubs_beta-dp21.261120.006-factory-68ea7ba2.zip) |
 | [Pixel 11](devices/cubs.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `cubs_beta` | 14.44 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-cp41.260831.019-factory-4f3a2e5b.zip) |
+| [Pixel 11 Pro Fold](devices/yogi.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `yogi_beta` | 14.17 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/yogi_beta-dp21.261204.009-factory-f69fed43.zip) |
 | [Pixel 11 Pro Fold](devices/yogi.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `yogi_beta` | 14.21 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261109.014-factory-fde58948.zip) |
 | [Pixel 11 Pro Fold](devices/yogi.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `yogi_beta` | 7.57 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/yogi_beta-zp11.261120.006-factory-781c2b0c.zip) |
-| [Pixel 11 Pro Fold](devices/yogi.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `yogi_beta` | 14.21 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/yogi_beta-dp21.261120.006-factory-8facb5a2.zip) |
 | [Pixel 11 Pro Fold](devices/yogi.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `yogi_beta` | 14.30 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-cp41.260831.019-factory-d1d1450f.zip) |
+| [Pixel Fold (felix)](devices/felix.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `felix_beta` | 3.74 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/felix_beta-dp21.261204.009-factory-0e089997.zip) |
 | [Pixel Fold (felix)](devices/felix.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `felix_beta` | 3.75 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261109.014-factory-5eef1854.zip) |
 | [Pixel Fold (felix)](devices/felix.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `felix_beta` | 3.75 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/felix_beta-zp11.261120.006-factory-7543c0df.zip) |
-| [Pixel Fold (felix)](devices/felix.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `felix_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/felix_beta-dp21.261120.006-factory-fba7ef57.zip) |
 | [Pixel Fold (felix)](devices/felix.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `felix_beta` | 3.74 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp41.260831.019-factory-45b77f52.zip) |
 | [Pixel Fold (felix)](devices/felix.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `felix_beta` | 3.69 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260623.012-factory-88fa7e29.zip) |
 | [Pixel Fold (felix)](devices/felix.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `felix_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp21.260330.011-factory-d00e6eba.zip) |
 | [Pixel Fold (felix)](devices/felix.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `felix_beta` | 3.51 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/felix_beta-cp11.251209.009.a1-factory-fbcb6094.zip) |
 | [Pixel Watch 5 (goteria)](devices/goteria.md) | _none_ | | | | | | |
+| [Pixel 8 Pro (husky)](devices/husky.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `husky_beta` | 3.77 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/husky_beta-dp21.261204.009-factory-a99cac67.zip) |
 | [Pixel 8 Pro (husky)](devices/husky.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `husky_beta` | 3.77 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-dp11.261109.014-factory-25ec8659.zip) |
 | [Pixel 8 Pro (husky)](devices/husky.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `husky_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/husky_beta-zp11.261120.006-factory-b81fa91f.zip) |
-| [Pixel 8 Pro (husky)](devices/husky.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `husky_beta` | 3.77 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/husky_beta-dp21.261120.006-factory-0ac4da69.zip) |
 | [Pixel 8 Pro (husky)](devices/husky.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `husky_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp41.260831.019-factory-26ef0c2c.zip) |
 | [Pixel 8 Pro (husky)](devices/husky.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `husky_beta` | 3.72 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260623.012-factory-5da70299.zip) |
 | [Pixel 8 Pro (husky)](devices/husky.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `husky_beta` | 3.74 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp21.260330.011-factory-f3ffdd3e.zip) |
 | [Pixel 8 Pro (husky)](devices/husky.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `husky_beta` | 3.53 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/husky_beta-cp11.251209.009.a1-factory-3833fc8e.zip) |
+| [Pixel 8 (shiba)](devices/shiba.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `shiba_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/shiba_beta-dp21.261204.009-factory-a59c7b2d.zip) |
 | [Pixel 8 (shiba)](devices/shiba.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `shiba_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261109.014-factory-1284f7e6.zip) |
 | [Pixel 8 (shiba)](devices/shiba.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `shiba_beta` | 3.75 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/shiba_beta-zp11.261120.006-factory-904e8e91.zip) |
-| [Pixel 8 (shiba)](devices/shiba.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `shiba_beta` | 3.76 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/shiba_beta-dp21.261120.006-factory-9cdc6028.zip) |
 | [Pixel 8 (shiba)](devices/shiba.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `shiba_beta` | 3.75 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp41.260831.019-factory-a9c91a75.zip) |
 | [Pixel 8 (shiba)](devices/shiba.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `shiba_beta` | 3.71 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260623.012-factory-cfbe2993.zip) |
 | [Pixel 8 (shiba)](devices/shiba.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `shiba_beta` | 3.73 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp21.260330.011-factory-f53107e8.zip) |
 | [Pixel 8 (shiba)](devices/shiba.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `shiba_beta` | 3.52 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/shiba_beta-cp11.251209.009.a1-factory-d6e5b9db.zip) |
+| [Pixel 7a (lynx)](devices/lynx.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `lynx_beta` | 3.64 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/lynx_beta-dp21.261204.009-factory-42a2b94b.zip) |
 | [Pixel 7a (lynx)](devices/lynx.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `lynx_beta` | 3.66 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261109.014-factory-562a431f.zip) |
 | [Pixel 7a (lynx)](devices/lynx.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `lynx_beta` | 3.64 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/lynx_beta-zp11.261120.006-factory-80d257f0.zip) |
-| [Pixel 7a (lynx)](devices/lynx.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `lynx_beta` | 3.66 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/lynx_beta-dp21.261120.006-factory-79034124.zip) |
 | [Pixel 7a (lynx)](devices/lynx.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `lynx_beta` | 3.64 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp41.260831.019-factory-e2754cb0.zip) |
 | [Pixel 7a (lynx)](devices/lynx.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `lynx_beta` | 3.59 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260623.012-factory-5c0f96dc.zip) |
 | [Pixel 7a (lynx)](devices/lynx.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `lynx_beta` | 3.62 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp21.260330.011-factory-00c1a329.zip) |
@@ -150,9 +150,9 @@ Generated 2026-12-17 12:37 UTC from [flash.android.com](https://flash.android.co
 | [Pixel 6 (oriole)](devices/oriole.md) | `CP11.251209.009` | Android 16 QPR3 Beta 2.1 |  | 14837756 | `oriole_beta` | 3.29 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/oriole_beta-cp11.251209.009-factory-889f8bc2.zip) |
 | [Pixel Watch - LTE (r11)](devices/r11.md) | _none_ | | | | | | |
 | [Pixel Watch - Bluetooth/Wi-Fi (r11btwifi)](devices/r11btwifi.md) | _none_ | | | | | | |
+| [Pixel 10 Pro Fold (rango)](devices/rango.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `rango_beta` | 11.65 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261204.009-factory-6f7c8d9d.zip) |
 | [Pixel 10 Pro Fold (rango)](devices/rango.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `rango_beta` | 11.66 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261109.014-factory-e298a88d.zip) |
 | [Pixel 10 Pro Fold (rango)](devices/rango.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `rango_beta` | 5.27 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/rango_beta-zp11.261120.006-factory-4f9ce6c6.zip) |
-| [Pixel 10 Pro Fold (rango)](devices/rango.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `rango_beta` | 11.68 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261120.006-factory-bdc2a8b7.zip) |
 | [Pixel 10 Pro Fold (rango)](devices/rango.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `rango_beta` | 10.61 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp41.260831.019-factory-9ac6bd09.zip) |
 | [Pixel 10 Pro Fold (rango)](devices/rango.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `rango_beta` | 10.53 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260623.012-factory-b34f5b1e.zip) |
 | [Pixel 10 Pro Fold (rango)](devices/rango.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `rango_beta` | 9.60 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp21.260330.011-factory-37e096a2.zip) |
@@ -160,24 +160,24 @@ Generated 2026-12-17 12:37 UTC from [flash.android.com](https://flash.android.co
 | [Pixel 5 (redfin)](devices/redfin.md) | _none_ | | | | | | |
 | [Pixel Watch 3 - LTE (seluna)](devices/seluna.md) | _none_ | | | | | | |
 | [Pixel Watch 3 - Bluetooth/Wi-Fi (solios)](devices/solios.md) | _none_ | | | | | | |
+| [Pixel 10a (stallion)](devices/stallion.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `stallion_beta` | 4.15 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/stallion_beta-dp21.261204.009-factory-f18e1c15.zip) |
 | [Pixel 10a (stallion)](devices/stallion.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `stallion_beta` | 4.15 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261109.014-factory-e095746c.zip) |
 | [Pixel 10a (stallion)](devices/stallion.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `stallion_beta` | 4.13 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/stallion_beta-zp11.261120.006-factory-499acaf2.zip) |
-| [Pixel 10a (stallion)](devices/stallion.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `stallion_beta` | 4.15 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/stallion_beta-dp21.261120.006-factory-f7cb9098.zip) |
 | [Pixel 10a (stallion)](devices/stallion.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `stallion_beta` | 4.18 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp41.260831.019-factory-95d3c598.zip) |
 | [Pixel 10a (stallion)](devices/stallion.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `stallion_beta` | 4.14 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp31.260623.012-factory-32568ad2.zip) |
 | [Pixel 10a (stallion)](devices/stallion.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `stallion_beta` | 4.16 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp21.260330.011-factory-7d3d8d75.zip) |
 | [Pixel 4a (sunfish)](devices/sunfish.md) | _none_ | | | | | | |
 | [Pixel 2 XL (taimen)](devices/taimen.md) | _none_ | | | | | | |
+| [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `tangorpro_beta` | 3.58 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/tangorpro_beta-dp21.261204.009-factory-09359f75.zip) |
 | [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `tangorpro_beta` | 3.60 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261109.014-factory-dae5c3da.zip) |
 | [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `tangorpro_beta` | 3.58 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/tangorpro_beta-zp11.261120.006-factory-bea197ef.zip) |
-| [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `tangorpro_beta` | 3.60 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/tangorpro_beta-dp21.261120.006-factory-5a3ee1b7.zip) |
 | [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `tangorpro_beta` | 3.60 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp41.260831.019-factory-dce25db4.zip) |
 | [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `tangorpro_beta` | 3.55 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260623.012-factory-19308669.zip) |
 | [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `tangorpro_beta` | 3.58 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp21.260330.011-factory-1cb1f813.zip) |
 | [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `CP11.251209.009.A1` | Android 16 QPR3 Beta 2.1 |  | 14840729 | `tangorpro_beta` | 3.39 GB | [zip](https://dl.google.com/developers/android/baklava/images/factory/tangorpro_beta-cp11.251209.009.a1-factory-d1f5b106.zip) |
+| [Pixel 9a (tegu)](devices/tegu.md) | `DP21.261204.009` | Android 18 Beta 2 |  | 17239458 | `tegu_beta` | 3.93 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/tegu_beta-dp21.261204.009-factory-d862d06d.zip) |
 | [Pixel 9a (tegu)](devices/tegu.md) | `DP11.261109.014` | Android 17 QPR3 Beta 6 |  | 17195202 | `tegu_beta` | 3.93 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-dp11.261109.014-factory-65b78649.zip) |
 | [Pixel 9a (tegu)](devices/tegu.md) | `ZP11.261120.006` | Android Canary 202612 | yes | 17159518 | `tegu_beta` | 3.91 GB | [zip](https://dl.google.com/developers/android/CANARY/images/factory/tegu_beta-zp11.261120.006-factory-fecd7c6d.zip) |
-| [Pixel 9a (tegu)](devices/tegu.md) | `DP21.261120.006` | Android 18 Beta 1 |  | 17058340 | `tegu_beta` | 3.93 GB | [zip](https://dl.google.com/developers/android/daifuku/images/factory/tegu_beta-dp21.261120.006-factory-6f51707d.zip) |
 | [Pixel 9a (tegu)](devices/tegu.md) | `CP41.260831.019` | Android 17 QPR2 Beta 7.1 |  | 16596456 | `tegu_beta` | 3.94 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp41.260831.019-factory-89a10264.zip) |
 | [Pixel 9a (tegu)](devices/tegu.md) | `CP31.260623.012` | Android 17 QPR1 Beta 9 |  | 16064790 | `tegu_beta` | 3.90 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260623.012-factory-cf99ed2b.zip) |
 | [Pixel 9a (tegu)](devices/tegu.md) | `CP21.260330.011` | Android 17 Beta 4.1 |  | 15499021 | `tegu_beta` | 3.93 GB | [zip](https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp21.260330.011-factory-031bb17b.zip) |
@@ -187,15 +187,15 @@ Generated 2026-12-17 12:37 UTC from [flash.android.com](https://flash.android.co
 
 | Device | Codename | Builds | Newest |
 |---|---|---|---|
-| [Pixel 10 (frankel)](devices/frankel.md) | `frankel` | 94 | `DP11.261109.014` (17195202) |
-| [Pixel 10 Pro (blazer)](devices/blazer.md) | `blazer` | 94 | `DP11.261109.014` (17195202) |
-| [Pixel 10 Pro Fold (rango)](devices/rango.md) | `rango` | 87 | `DP11.261109.014` (17195202) |
-| [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `mustang` | 94 | `DP11.261109.014` (17195202) |
-| [Pixel 10a (stallion)](devices/stallion.md) | `stallion` | 54 | `DP11.261109.014` (17195202) |
-| [Pixel 11](devices/cubs.md) | `cubs` | 26 | `DP11.261109.014` (17195202) |
-| [Pixel 11 Pro](devices/grizzly.md) | `grizzly` | 26 | `DP11.261109.014` (17195202) |
-| [Pixel 11 Pro Fold](devices/yogi.md) | `yogi` | 26 | `DP11.261109.014` (17195202) |
-| [Pixel 11 Pro XL](devices/kodiak.md) | `kodiak` | 26 | `DP11.261109.014` (17195202) |
+| [Pixel 10 (frankel)](devices/frankel.md) | `frankel` | 95 | `DP21.261204.009` (17239458) |
+| [Pixel 10 Pro (blazer)](devices/blazer.md) | `blazer` | 95 | `DP21.261204.009` (17239458) |
+| [Pixel 10 Pro Fold (rango)](devices/rango.md) | `rango` | 88 | `DP21.261204.009` (17239458) |
+| [Pixel 10 Pro XL (mustang)](devices/mustang.md) | `mustang` | 95 | `DP21.261204.009` (17239458) |
+| [Pixel 10a (stallion)](devices/stallion.md) | `stallion` | 55 | `DP21.261204.009` (17239458) |
+| [Pixel 11](devices/cubs.md) | `cubs` | 27 | `DP21.261204.009` (17239458) |
+| [Pixel 11 Pro](devices/grizzly.md) | `grizzly` | 27 | `DP21.261204.009` (17239458) |
+| [Pixel 11 Pro Fold](devices/yogi.md) | `yogi` | 27 | `DP21.261204.009` (17239458) |
+| [Pixel 11 Pro XL](devices/kodiak.md) | `kodiak` | 27 | `DP21.261204.009` (17239458) |
 | [Pixel 2 (walleye)](devices/walleye.md) | `walleye` | 56 | `RP1A.201005.004.A1` (6934943) |
 | [Pixel 2 XL (taimen)](devices/taimen.md) | `taimen` | 52 | `RP1A.201005.004.A1` (6934943) |
 | [Pixel 3 (blueline)](devices/blueline.md) | `blueline` | 112 | `SP1A.210812.016.C2` (8618562) |
@@ -211,19 +211,19 @@ Generated 2026-12-17 12:37 UTC from [flash.android.com](https://flash.android.co
 | [Pixel 6 (oriole)](devices/oriole.md) | `oriole` | 262 | `CP3A.261005.002.A2` (16701390) |
 | [Pixel 6 Pro (raven)](devices/raven.md) | `raven` | 261 | `CP3A.261005.002.A2` (16701390) |
 | [Pixel 6a (bluejay)](devices/bluejay.md) | `bluejay` | 78 | `DP11.261109.014` (17195202) |
-| [Pixel 7 (panther)](devices/panther.md) | `panther` | 216 | `DP11.261109.014` (17195202) |
-| [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `cheetah` | 216 | `DP11.261109.014` (17195202) |
-| [Pixel 7a (lynx)](devices/lynx.md) | `lynx` | 184 | `DP11.261109.014` (17195202) |
-| [Pixel 8 (shiba)](devices/shiba.md) | `shiba` | 173 | `DP11.261109.014` (17195202) |
-| [Pixel 8 Pro (husky)](devices/husky.md) | `husky` | 174 | `DP11.261109.014` (17195202) |
-| [Pixel 8a (akita)](devices/akita.md) | `akita` | 144 | `DP11.261109.014` (17195202) |
-| [Pixel 9 (tokay)](devices/tokay.md) | `tokay` | 141 | `DP11.261109.014` (17195202) |
-| [Pixel 9 Pro (caiman)](devices/caiman.md) | `caiman` | 138 | `DP11.261109.014` (17195202) |
-| [Pixel 9 Pro Fold (comet)](devices/comet.md) | `comet` | 137 | `DP11.261109.014` (17195202) |
-| [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `komodo` | 139 | `DP11.261109.014` (17195202) |
-| [Pixel 9a (tegu)](devices/tegu.md) | `tegu` | 103 | `DP11.261109.014` (17195202) |
-| [Pixel Fold (felix)](devices/felix.md) | `felix` | 183 | `DP11.261109.014` (17195202) |
-| [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `tangorpro` | 158 | `DP11.261109.014` (17195202) |
+| [Pixel 7 (panther)](devices/panther.md) | `panther` | 217 | `DP21.261204.009` (17239458) |
+| [Pixel 7 Pro (cheetah)](devices/cheetah.md) | `cheetah` | 217 | `DP21.261204.009` (17239458) |
+| [Pixel 7a (lynx)](devices/lynx.md) | `lynx` | 185 | `DP21.261204.009` (17239458) |
+| [Pixel 8 (shiba)](devices/shiba.md) | `shiba` | 174 | `DP21.261204.009` (17239458) |
+| [Pixel 8 Pro (husky)](devices/husky.md) | `husky` | 175 | `DP21.261204.009` (17239458) |
+| [Pixel 8a (akita)](devices/akita.md) | `akita` | 145 | `DP21.261204.009` (17239458) |
+| [Pixel 9 (tokay)](devices/tokay.md) | `tokay` | 142 | `DP21.261204.009` (17239458) |
+| [Pixel 9 Pro (caiman)](devices/caiman.md) | `caiman` | 139 | `DP21.261204.009` (17239458) |
+| [Pixel 9 Pro Fold (comet)](devices/comet.md) | `comet` | 138 | `DP21.261204.009` (17239458) |
+| [Pixel 9 Pro XL (komodo)](devices/komodo.md) | `komodo` | 140 | `DP21.261204.009` (17239458) |
+| [Pixel 9a (tegu)](devices/tegu.md) | `tegu` | 104 | `DP21.261204.009` (17239458) |
+| [Pixel Fold (felix)](devices/felix.md) | `felix` | 184 | `DP21.261204.009` (17239458) |
+| [Pixel Tablet (tangorpro)](devices/tangorpro.md) | `tangorpro` | 159 | `DP21.261204.009` (17239458) |
 | [Pixel Watch - Bluetooth/Wi-Fi (r11btwifi)](devices/r11btwifi.md) | `r11btwifi` | 34 | `BW1A.251005.003.W1` (14124465) |
 | [Pixel Watch - LTE (r11)](devices/r11.md) | `r11` | 38 | `BW1A.251005.003.W1` (14124465) |
 | [Pixel Watch 2 - Bluetooth/Wi-Fi (aurora)](devices/aurora.md) | `aurora` | 21 | `CP3A.260905.002.E1` (16053217) |
